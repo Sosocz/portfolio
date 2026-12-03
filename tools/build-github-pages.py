@@ -22,6 +22,11 @@ for file in destination.rglob('*'):
         continue
     text = file.read_text(encoding='utf-8')
     text = prefix.sub('/portfolio/', text)
+    if file.name == 'portfolio-runtime.js':
+        text = text.replace('return "/"+local[A]', 'return "/portfolio/"+local[A]')
+        text = text.replace('return"/"+local[A]', 'return"/portfolio/"+local[A]')
+        text = text.replace('window.location.pathname==="/"', 'window.location.pathname==="/portfolio/"')
+        text = text.replace('window.location.pathname==="/index.html"', 'window.location.pathname==="/portfolio/index.html"')
     # Navigation to the site root is distinct from other absolute paths.
     if file.suffix == '.html':
         text = text.replace('href="/"', 'href="/portfolio/"')
