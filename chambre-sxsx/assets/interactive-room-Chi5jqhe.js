@@ -1,3 +1,4 @@
+import {loadRoomGeometry as loadRoomOptimized} from "../src/room-geometry-loader.js";
 (function(){const e=document.createElement("link").relList;if(e&&e.supports&&e.supports("modulepreload"))return;for(const i of document.querySelectorAll('link[rel="modulepreload"]'))n(i);new MutationObserver(i=>{for(const s of i)if(s.type==="childList")for(const a of s.addedNodes)a.tagName==="LINK"&&a.rel==="modulepreload"&&n(a)}).observe(document,{childList:!0,subtree:!0});function t(i){const s={};return i.integrity&&(s.integrity=i.integrity),i.referrerPolicy&&(s.referrerPolicy=i.referrerPolicy),i.crossOrigin==="use-credentials"?s.credentials="include":i.crossOrigin==="anonymous"?s.credentials="omit":s.credentials="same-origin",s}function n(i){if(i.ep)return;i.ep=!0;const s=t(i);fetch(i.href,s)}})();/**
  * @license
  * Copyright 2010-2024 Three.js Authors
@@ -3866,24 +3867,6 @@ function installRoomResize(renderer,camera){
  return ()=>{removeEventListener('resize',resize);if(pending)cancelAnimationFrame(pending);};
 }
 
-async function loadRoomOptimized(loader){
- if(typeof DecompressionStream==='undefined')return loader.loadAsync(iS("chambre-sxsx.gltf"));
- try{
-  const [modelResponse,bufferResponse]=await Promise.all([fetch(iS("chambre-sxsx.optimized.gltf")),fetch(iS("chambre-sxsx.bin.gz"))]);
-  if(!modelResponse.ok||!bufferResponse.ok)throw Error("Room download failed");
-  const model=await modelResponse.json(),packed=await bufferResponse.arrayBuffer();
-  const signature=new Uint8Array(packed,0,2);
-  const binary=signature[0]===31&&signature[1]===139?await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():packed;
-  if(binary.byteLength!==model.buffers[0].byteLength)throw Error("Incomplete room geometry");
-  delete model.buffers[0].uri;
-  const json=new TextEncoder().encode(JSON.stringify(model)),jsonLength=(json.length+3)&~3,binLength=(binary.byteLength+3)&~3;
-  const glb=new ArrayBuffer(28+jsonLength+binLength),view=new DataView(glb),bytes=new Uint8Array(glb);
-  view.setUint32(0,0x46546c67,true);view.setUint32(4,2,true);view.setUint32(8,glb.byteLength,true);
-  view.setUint32(12,jsonLength,true);view.setUint32(16,0x4e4f534a,true);bytes.fill(32,20,20+jsonLength);bytes.set(json,20);
-  view.setUint32(20+jsonLength,binLength,true);view.setUint32(24+jsonLength,0x004e4942,true);bytes.set(new Uint8Array(binary),28+jsonLength);
-  return await loader.parseAsync(glb,new URL('./',document.baseURI).href);
- }catch(error){console.warn('Using original lossless room files',error);return loader.loadAsync(iS("chambre-sxsx.gltf"));}
-}
 const iS=r=>new URL(r,document.baseURI).href,rS=new URLSearchParams(location.search);var Ou;(Ou=document.querySelector("#theme"))==null||Ou.remove();rS.has("embed")&&document.body.classList.add("embed");const roomCanvas=document.createElement('canvas');let roomContext=null;
 for(const antialias of [true,false]){try{roomContext=roomCanvas.getContext('webgl2',{alpha:true,antialias,depth:true,stencil:false,premultipliedAlpha:true,preserveDrawingBuffer:false,powerPreference:'default'});}catch{}if(roomContext)break;}
 if(!roomContext){document.dispatchEvent(new Event('room-error'))}else{
