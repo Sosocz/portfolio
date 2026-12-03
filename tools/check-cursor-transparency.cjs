@@ -1,0 +1,12 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const code=fs.readFileSync(__dirname+'/../dist/portfolio-runtime.js','utf8');
+const start=code.indexOf('function clearRoomHelmetTarget('),end=code.indexOf('function createDormantRoomHead()',start);
+assert(start>=0&&end>start,'The unused helmet texture must be cleared with explicit transparency.');
+const ctx={};vm.createContext(ctx);vm.runInContext(code.slice(start,end),ctx);
+let alpha=1,target='previous-target',clearedAlpha=null;
+const renderer={getClearAlpha:()=>alpha,setClearAlpha:v=>alpha=v,getRenderTarget:()=>target,setRenderTarget:v=>target=v,clear(){clearedAlpha=alpha;assert.equal(target,'helmet-target')}};
+ctx.clearRoomHelmetTarget(renderer,'helmet-target');
+assert.equal(clearedAlpha,0,'opaque black pixels must not replace the original cursor colors');
+assert.equal(alpha,1,'restore the renderer state');assert.equal(target,'previous-target');
+assert(code.includes('clearRoomHelmetTarget(this.gl.renderer.instance,this.helmet.renderTarget)'));
+console.log('PASS: cursor backing texture is transparent even when renderer clear alpha was opaque; previous render target and alpha are restored.');
