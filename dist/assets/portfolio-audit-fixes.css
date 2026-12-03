@@ -8,3 +8,13 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 .calendar-hero-rive-w{width:clamp(110px,14vw,200px);right:1rem;bottom:-3.5rem;pointer-events:none}
 .calendar-hero-layout{position:relative!important}
 .calendar-hero-rive-w{width:clamp(110px,14vw,200px)!important;right:1rem!important;bottom:-3.5rem!important;left:auto!important;top:auto!important;transform:none!important}
+
+/* Keep the established gray palette readable over the dark journey panels. */
+[data-page="home"] .horizontal-item-layout .text-eyebrow,[data-page="home"] .horizontal-item-layout .horizontal-item-text{color:#afb5c0}
+/* Increase the click area without changing the type, colors or animation. */
+.callout-socials-links-layout>.text-link-w,.footer-links-layout>.text-link-w{min-height:24px;display:inline-flex;align-items:center}
+[data-page="home"] .callout-socials-layout>.text-title-lg-mona,[data-page="home"] .callout-socials-layout .text-cta-short-intro{color:#f4f4ed}
+
+.off-t-hero-stats-layout .text-eyebrow,.off-t-hero-stats-layout .text-body-lg-brier{color:#555b66!important}
+[data-page="on-track"] .text-on-t-large-number.unit{color:#69717e}
+.projects-page main>section:not(.projects-hero)>.eyebrow,.projects-page #bachelor>.ecf-download{color:#28644f!important}
