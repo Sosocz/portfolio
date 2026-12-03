@@ -7,6 +7,7 @@ Conserver le design, les animations, les interactions et le démarrage automatiq
 ## Changements
 
 - Le moteur WebGL est créé uniquement pour une page contenant une scène `[data-gl]`. Expérience, Labo et Formation ne téléchargent plus les anciennes ressources 3D. Un retour animé à l’accueil initialise le moteur et réutilise le chargement déjà prêt.
+- Après une sortie de l’accueil, les passes GPU du moteur principal sont suspendues tant qu’aucune scène n’est présente ; elles reprennent au retour.
 - Sur l’accueil, cinq ressources de fond et de police suffisent au moteur principal. Le portrait et le casque hérités étaient déjà invisibles sous la chambre intégrée : ils gardent une interface inactive pour conserver le défilement et le compositeur, sans leurs modèles, textures ni matériaux coûteux. Les ressources d’origine restent dans le dépôt.
 - La chambre utilise une représentation EXT_meshopt_compression sans filtre ni quantification. Les 570 blocs de géométrie décodés sont identiques aux originaux. Les maillages, matériaux, nœuds, textures, UV et animations sont conservés.
 - Transport gzip de la géométrie : 10 591 545 → 9 057 537 octets (−14,5 %). Le décodeur MIT est hébergé avec le site ; il n’ajoute aucune connexion à un tiers.
