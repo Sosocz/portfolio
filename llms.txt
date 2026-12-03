@@ -1,0 +1,26 @@
+# Portfolio de Sofiane Ghazal
+
+> Portfolio personnel en français : expérience professionnelle, formation et projets en systèmes, réseaux et cybersécurité. Les pages et preuves liées ci-dessous font référence ; ce fichier est un sommaire de découverte facultatif.
+
+## Identité
+
+Sofiane Ghazal est technicien systèmes et réseaux chez HELPLINE et suit un cycle ingénieur IRSM au CNAM. Ses expériences présentées comprennent MRG, puis des missions HELPLINE chez Société Générale et Wavestone. Ses projets couvrent notamment Active Directory, Windows Server, réseaux Cisco, supervision et laboratoires cybersécurité. Les laboratoires terminés, badges de formation et certifications éditeur sont distingués dans le portfolio.
+
+## Pages de référence
+
+- [Accueil et profil](https://sosocz.github.io/portfolio/)
+- [Expérience professionnelle](https://sosocz.github.io/portfolio/off-track/)
+- [Laboratoire cybersécurité](https://sosocz.github.io/portfolio/on-track/)
+- [Projets et preuves techniques](https://sosocz.github.io/portfolio/projets/)
+- [Parcours et formations](https://sosocz.github.io/portfolio/calendar/)
+- [Mentions légales et confidentialité](https://sosocz.github.io/portfolio/mentions-legales/)
+
+## Profils publics
+
+- [GitHub](https://github.com/Sosocz)
+- [Credly : badges vérifiables](https://www.credly.com/users/sofiane-ghazal)
+- [LinkedIn](https://www.linkedin.com/in/sofiane-g-926008448)
+
+## Contact
+
+- [Écrire à Sofiane](mailto:sofiane.ghazal2@gmail.com)

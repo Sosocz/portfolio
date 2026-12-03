@@ -111,7 +111,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/01ac1bb7-2352-4c22-ba83-f92b790bebab/01_Contexte_infrastructure.pdf",
       "href": "#bts-contexte",
-      "url": "/assets/projects/docs/bts/BTS_01_Contexte_infrastructure.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_01_Contexte_infrastructure.pdf",
       "document": {
         "filename": "BTS_01_Contexte_infrastructure.pdf",
         "pages": 7,
@@ -131,7 +131,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/76f3bd96-fe60-4cfd-a048-397a147da4d7/02_Plan_IP_et_routage.pdf",
       "href": "#bts-plan-ip",
-      "url": "/assets/projects/docs/bts/BTS_02_Plan_IP_et_routage.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_02_Plan_IP_et_routage.pdf",
       "document": {
         "filename": "BTS_02_Plan_IP_et_routage.pdf",
         "pages": 4,
@@ -150,7 +150,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/87983fce-23c4-41c9-a72a-a039626ec802/03_Service_DHCP.pdf",
       "href": "#bts-dhcp",
-      "url": "/assets/projects/docs/bts/BTS_03_Service_DHCP.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_03_Service_DHCP.pdf",
       "document": {
         "filename": "BTS_03_Service_DHCP.pdf",
         "pages": 2,
@@ -170,7 +170,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/83abc2cb-d6d7-43f6-bcf1-34d772f043ed/04_Docker_services.pdf",
       "href": "#bts-docker",
-      "url": "/assets/projects/docs/bts/BTS_04_Docker_services.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_04_Docker_services.pdf",
       "document": {
         "filename": "BTS_04_Docker_services.pdf",
         "pages": 5,
@@ -190,7 +190,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/43b903f8-75dd-4ae5-ae4f-0cf69d749d1c/05_Hardening_SSH_Fail2ban.pdf",
       "href": "#bts-ssh",
-      "url": "/assets/projects/docs/bts/BTS_05_Hardening_SSH_Fail2ban.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_05_Hardening_SSH_Fail2ban.pdf",
       "document": {
         "filename": "BTS_05_Hardening_SSH_Fail2ban.pdf",
         "pages": 4,
@@ -210,7 +210,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/510b22ab-44e7-4d90-88fb-98fe696f1d74/06_GLPI_ITSM.pdf",
       "href": "#bts-glpi",
-      "url": "/assets/projects/docs/bts/BTS_06_GLPI_ITSM.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_06_GLPI_ITSM.pdf",
       "document": {
         "filename": "BTS_06_GLPI_ITSM.pdf",
         "pages": 5,
@@ -229,7 +229,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/0dbfdb01-fc89-4254-ac49-0e98c68e38b4/07_HAProxy_HA.pdf",
       "href": "#bts-haproxy",
-      "url": "/assets/projects/docs/bts/BTS_07_HAProxy_HA.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_07_HAProxy_HA.pdf",
       "document": {
         "filename": "BTS_07_HAProxy_HA.pdf",
         "pages": 3,
@@ -249,7 +249,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/87f76787-9385-4730-8702-acfaa3cb581b/08_Active_Directory.pdf",
       "href": "#bts-ad",
-      "url": "/assets/projects/docs/bts/BTS_08_Active_Directory.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_08_Active_Directory.pdf",
       "document": {
         "filename": "BTS_08_Active_Directory.pdf",
         "pages": 4,
@@ -269,7 +269,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/a46f311b-5270-4aeb-8c5e-2fdae106923b/09_VPN_securise_PKI.pdf",
       "href": "#bts-vpn",
-      "url": "/assets/projects/docs/bts/BTS_09_VPN_securise_PKI.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_09_VPN_securise_PKI.pdf",
       "document": {
         "filename": "BTS_09_VPN_securise_PKI.pdf",
         "pages": 5,
@@ -288,7 +288,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/2391678f-0d48-408b-9982-6b6ccf563d6d/10_Analyse_ARP.pdf",
       "href": "#bts-arp",
-      "url": "/assets/projects/docs/bts/BTS_10_Analyse_ARP.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_10_Analyse_ARP.pdf",
       "document": {
         "filename": "BTS_10_Analyse_ARP.pdf",
         "pages": 4,
@@ -308,7 +308,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/effbf520-cb0d-44cd-b103-67d176e2ed0f/11_Proxy_Squid_ACL.pdf",
       "href": "#bts-squid",
-      "url": "/assets/projects/docs/bts/BTS_11_Proxy_Squid_ACL.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_11_Proxy_Squid_ACL.pdf",
       "document": {
         "filename": "BTS_11_Proxy_Squid_ACL.pdf",
         "pages": 4,
@@ -327,7 +327,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/b40c0516-164e-4f63-bb7d-d03f2ec8fc42/12_Nagios_supervision.pdf",
       "href": "#bts-nagios",
-      "url": "/assets/projects/docs/bts/BTS_12_Nagios_supervision.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_12_Nagios_supervision.pdf",
       "document": {
         "filename": "BTS_12_Nagios_supervision.pdf",
         "pages": 11,
@@ -345,7 +345,7 @@
         "Routage",
         "Commutation"
       ],
-      "url": "/assets/projects/docs/bts/BTS_13_VLAN_interVLAN.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_13_VLAN_interVLAN.pdf",
       "href": "#bts-vlan",
       "document": {
         "filename": "BTS_13_VLAN_interVLAN.pdf",
@@ -365,7 +365,7 @@
       ],
       "source_document": "https://sofiane-infra-lab.lovable.app/__l5e/assets-v1/c44bf1e8-e714-46ba-abd2-5d7fc1842951/14_Service_DNS.pdf",
       "href": "#bts-dns",
-      "url": "/assets/projects/docs/bts/BTS_14_Service_DNS.pdf",
+      "url": "/portfolio/assets/projects/docs/bts/BTS_14_Service_DNS.pdf",
       "document": {
         "filename": "BTS_14_Service_DNS.pdf",
         "pages": 4,
@@ -583,7 +583,7 @@
       }
     }
   ],
-  "ecf_pdf": "/assets/projects/docs/ECF_Sofiane_Portfolio.pdf",
+  "ecf_pdf": "/portfolio/assets/projects/docs/ECF_Sofiane_Portfolio.pdf",
   "engineering": [
     {
       "id": "ha-pra",
