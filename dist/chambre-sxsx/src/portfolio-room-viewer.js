@@ -42,11 +42,13 @@ const ready=loadRoomGeometry(new GLTFLoader()).then(async(asset)=>{
   if(typeof renderer.compileAsync==='function')await renderer.compileAsync(scene,camera).catch(()=>{});
   const interactions=await createRoomInteractions(controls);
   motion=createRoomMotion(root,camera,renderer.domElement,{onActivate:interactions.activate,isBlocked:interactions.isBlocked});
-  steam=await createRoomSteam(root).catch(error=>{console.warn(error);return null;});
+  createRoomSteam(root).then(value=>{steam=value}).catch(error=>{console.warn(error)});
   document.querySelector('#replay')?.addEventListener('click',()=>motion.replay());
   document.querySelector('#reset')?.addEventListener('click',()=>{controls.target.copy(center);camera.position.copy(center).add(roomViewOffset);controls.update();});
   document.querySelector('#status').textContent='Chambre SXSX · jour uniquement · fond transparent';
+  renderer.render(scene,camera);window.SXSXRoomReady=true;document.documentElement.dataset.roomState='ready';
   document.dispatchEvent(new CustomEvent('room-ready'));
+  if(parent!==window&&!window.SXSXRoomRecoveryInstalled)parent.postMessage({type:'sxsx-room-ready'},location.origin);
   return root;
 }).catch(error=>{document.querySelector('#status').textContent=error.message;console.error(error);});
 installRoomResize(renderer,camera);

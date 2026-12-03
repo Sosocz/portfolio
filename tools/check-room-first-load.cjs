@@ -1,0 +1,33 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=__dirname+'/../dist/chambre-sxsx/';
+const code=fs.readFileSync(root+'room-fallback.js','utf8');
+function boot(attempt=0){
+ const listeners=new Map(),timers=[],messages=[],reloads=[];
+ const fallback={hidden:false,setAttribute(){this.hidden=true},removeAttribute(){this.hidden=false}};
+ const status={textContent:''},retry={hidden:true,addEventListener(){}};
+ const document={documentElement:{dataset:{}},addEventListener:(name,fn)=>listeners.set(name,fn),dispatchEvent:e=>listeners.get(e.type)?.(e),getElementById:id=>id==='room-fallback'?fallback:id==='room-retry'?retry:null,querySelector:()=>status};
+ const parent={postMessage:m=>messages.push(m)};
+ const location={href:'https://example.test/portfolio/chambre-sxsx/?embed&room-attempt='+attempt,origin:'https://example.test',replace:u=>reloads.push(u)};
+ const context={document,parent,location,URL,URLSearchParams,Event:class{constructor(type){this.type=type}},setTimeout:(fn,delay)=>{timers.push({fn,delay});return timers.length},clearTimeout(){},addEventListener:(name,fn)=>listeners.set(name,fn)};
+ context.window=context;vm.createContext(context);vm.runInContext(code,context);
+ return{context,document,listeners,timers,messages,reloads,fallback,retry};
+}
+const initial=boot();
+assert.equal(initial.document.documentElement.dataset.roomState,'loading');
+assert.equal(initial.fallback.hidden,true,'the old poster and link strip must not flash on embedded startup');
+initial.listeners.get('room-error')();
+assert.equal(initial.document.documentElement.dataset.roomState,'loading');
+assert.equal(initial.timers.length,1,'retry automatically, without asking the visitor to refresh');
+initial.timers[0].fn();assert.equal(new URL(initial.reloads[0]).searchParams.get('room-attempt'),'1');
+const ready=boot();ready.listeners.get('room-ready')();
+assert.equal(ready.context.SXSXRoomReady,true);assert.equal(ready.document.documentElement.dataset.roomState,'ready');
+assert(ready.fallback.hidden);assert(ready.messages.some(m=>m.type==='sxsx-room-ready'));
+ready.listeners.get('room-error')();assert.equal(ready.timers.length,0,'ignore stale startup errors after the first frame');
+const failed=boot(2);failed.listeners.get('room-error')();
+assert.equal(failed.document.documentElement.dataset.roomState,'error');assert.equal(failed.timers.length,0,'bounded retries');assert(failed.fallback.hidden);assert.equal(failed.retry.hidden,false);
+const html=fs.readFileSync(root+'index.html','utf8');
+assert(html.indexOf('room-fallback.js')<html.indexOf('type="module"'),'register error recovery before loading the module');
+assert(html.includes('id="room-loading"'));assert(html.includes('html[data-room-state="ready"] body.embed>canvas'));
+const compiled=fs.readFileSync(root+'assets/interactive-room-Chi5jqhe.js','utf8');
+assert(compiled.includes('ui.render(Ka,tr),window.SXSXRoomReady=!0'),'only reveal the 3D canvas after rendering its first frame');
+console.log('PASS: no poster/button flash, automatic bounded startup retry, first-frame readiness, stale-error protection and clean final retry UI.');
