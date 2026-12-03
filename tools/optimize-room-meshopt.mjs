@@ -1,0 +1,51 @@
+// Lossless geometry transport: preserve every decoded byte and all scene data.
+import fs from 'node:fs';
+import path from 'node:path';
+import zlib from 'node:zlib';
+import crypto from 'node:crypto';
+import assert from 'node:assert/strict';
+import {pathToFileURL,fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const packageRoot=process.argv[2];
+if(!packageRoot)throw new Error('Pass the installed meshoptimizer package directory.');
+const {MeshoptEncoder,MeshoptDecoder}=await import(pathToFileURL(path.resolve(packageRoot,'index.js')));
+await Promise.all([MeshoptEncoder.ready,MeshoptDecoder.ready]);
+const dir=path.join(root,'dist/chambre-sxsx');
+const original=JSON.parse(fs.readFileSync(path.join(dir,'chambre-sxsx.optimized.gltf'),'utf8'));
+const binary=zlib.gunzipSync(fs.readFileSync(path.join(dir,'chambre-sxsx.bin.gz')));
+const model=structuredClone(original);
+const indexViews=new Set(model.meshes.flatMap(m=>m.primitives).filter(p=>p.indices!==undefined).map(p=>model.accessors[p.indices].bufferView));
+const components={5120:1,5121:1,5122:2,5123:2,5125:4,5126:4};
+const sizes={SCALAR:1,VEC2:2,VEC3:3,VEC4:4,MAT2:4,MAT3:9,MAT4:16};
+const chunks=[];let offset=0,decodedBytes=0;
+for(let index=0;index<model.bufferViews.length;index++){
+ const view=model.bufferViews[index];
+ const accessor=model.accessors.find(a=>a.bufferView===index);
+ const mode=indexViews.has(index)?'INDICES':'ATTRIBUTES';
+ const stride=mode==='INDICES'?components[accessor.componentType]:view.byteStride||(accessor?components[accessor.componentType]*sizes[accessor.type]:4);
+ assert(stride>0&&view.byteLength%stride===0,'Unexpected buffer view layout '+index);
+ assert(mode!=='ATTRIBUTES'||stride%4===0,'Unaligned vertex layout '+index);
+ const count=view.byteLength/stride;
+ const input=binary.subarray(view.byteOffset||0,(view.byteOffset||0)+view.byteLength);
+ const encoded=MeshoptEncoder.encodeGltfBuffer(input,count,stride,mode);
+ const decoded=new Uint8Array(input.length);
+ MeshoptDecoder.decodeGltfBuffer(decoded,count,stride,encoded,mode,'NONE');
+ assert.equal(Buffer.compare(input,decoded),0,'Geometry changed in view '+index);
+ view.buffer=1;
+ view.extensions={...view.extensions,EXT_meshopt_compression:{buffer:0,byteOffset:offset,byteLength:encoded.length,byteStride:stride,count,mode,filter:'NONE'}};
+ chunks.push(encoded);offset+=encoded.length;decodedBytes+=decoded.length;
+ const padding=(4-offset%4)%4;
+ if(padding){chunks.push(Buffer.alloc(padding));offset+=padding;}
+}
+const encoded=Buffer.concat(chunks);
+model.buffers=[{byteLength:encoded.length,uri:'chambre-sxsx.meshopt.bin'},{byteLength:binary.length,extensions:{EXT_meshopt_compression:{fallback:true}}}];
+model.extensionsUsed=[...new Set([...model.extensionsUsed,'EXT_meshopt_compression'])];
+model.extensionsRequired=[...new Set([...model.extensionsRequired,'EXT_meshopt_compression'])];
+const compressed=zlib.gzipSync(encoded,{level:9});
+fs.writeFileSync(path.join(dir,'chambre-sxsx.meshopt.bin.gz'),compressed);
+fs.writeFileSync(path.join(dir,'chambre-sxsx.meshopt.gltf'),JSON.stringify(model));
+fs.copyFileSync(path.resolve(packageRoot,'meshopt_decoder.mjs'),path.join(dir,'assets/meshopt_decoder.js'));
+fs.copyFileSync(path.resolve(packageRoot,'LICENSE.md'),path.join(dir,'assets/meshoptimizer-LICENSE.md'));
+const report={method:'EXT_meshopt_compression, version 0, filter NONE, no quantization/reordering/simplification',views:model.bufferViews.length,decodedBytes,originalBufferBytes:binary.length,beforeGzipBytes:fs.statSync(path.join(dir,'chambre-sxsx.bin.gz')).size,afterGzipBytes:compressed.length,encodedBytes:encoded.length,identicalViews:model.bufferViews.length,sceneMetadataUnchanged:true,sha256:crypto.createHash('sha256').update(compressed).digest('hex')};
+fs.writeFileSync(path.join(root,'source-assets/quality-checks/room-meshopt-lossless.json'),JSON.stringify(report,null,2));
+console.log(JSON.stringify(report,null,2));

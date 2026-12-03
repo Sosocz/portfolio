@@ -1,0 +1,12 @@
+{
+  "method": "EXT_meshopt_compression, version 0, filter NONE, no quantization/reordering/simplification",
+  "views": 570,
+  "decodedBytes": 20780044,
+  "originalBufferBytes": 20779984,
+  "beforeGzipBytes": 10591545,
+  "afterGzipBytes": 9057537,
+  "encodedBytes": 12551700,
+  "identicalViews": 570,
+  "sceneMetadataUnchanged": true,
+  "sha256": "cc00538ca914bf34f80d1d1d80dd3387e0a3b08d28e6a62c67ebfbdaefcc169b"
+}

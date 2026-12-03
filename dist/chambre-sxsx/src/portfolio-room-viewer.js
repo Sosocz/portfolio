@@ -1,4 +1,5 @@
 import {freezeRoomTransforms,roomMaterialFor,installRoomResize} from './room-performance.js';
+import {loadRoomGeometry} from './room-geometry-loader.js';
 import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -19,7 +20,7 @@ const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamp
 window.SXSXRoomPageScroll?.bind(controls);
 const ambient=new THREE.HemisphereLight(0xdde9e8,0x967557,.9);scene.add(ambient);
 const wallpaper=createDesktopWallpaper();let screen,motion,steam;
-const ready=new GLTFLoader().loadAsync(base('chambre-sxsx.gltf')).then(async(asset)=>{
+const ready=loadRoomGeometry(new GLTFLoader()).then(async(asset)=>{
   const root=asset.scene,roomMaterials=new WeakMap();
   root.traverse(node=>{
     if(!node.isMesh)return;

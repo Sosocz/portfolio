@@ -14,7 +14,7 @@ const C=vm.runInNewContext('(class {'+code.slice(a,b)+'})',ctx);
  callbacks[0](99); // stale success must not overwrite the retried asset
  assert.equal(assigned,42);callbacks[1](55);await pending;assert.equal(assigned,55);
  // Read actual desktop/mobile config; every texture, decoder, environment and font is bundled.
- const start=code.indexOf('window.landoGL={reveal:'),end=code.indexOf(';if(eR.isWebGL2Available())',start);
+ const start=code.indexOf('window.landoGL={reveal:'),end=code.indexOf(';/* demand-loaded graphics */',start);
  for(const iQ of ['webp','ktx2']){
   const cfg={window:{},vQ:'/assets/gl',iQ};vm.runInNewContext(code.slice(start,end),cfg);
   function check(x){if(typeof x==='string'){assert.ok(x.startsWith('/assets/gl/'));assert.ok(fs.existsSync('dist'+x),x)}else Object.values(x).forEach(check)}check(cfg.window.landoGL.assets);
@@ -36,7 +36,7 @@ const C=vm.runInNewContext('(class {'+code.slice(a,b)+'})',ctx);
  // A navigation during download invalidates the old world request; mount current page once.
  let ready;const pendingGraphics=new Promise(resolve=>ready=resolve);let initialized=0,added=0;
  const wa=code.indexOf('async function syncPortfolioWorld()'),wb=code.indexOf('var vQ=',wa);
- const worldctx={portfolioGraphicsReady:pendingGraphics,portfolioWorldGeneration:0,bI:{isLoaded:false,init(){this.isLoaded=true;initialized++},world:{add(){added++},destroy(){}},renderer:{add(){}}},queuePortfolioRefresh(){},document:{documentElement:{classList:{remove(){},add(){}}}},console};
+ const worldctx={portfolioNeedsGraphics:()=>true,ensurePortfolioGraphics:()=>pendingGraphics,portfolioGraphicsReady:pendingGraphics,portfolioWorldGeneration:0,bI:{isLoaded:false,init(){this.isLoaded=true;initialized++},world:{add(){added++},destroy(){}},renderer:{add(){}}},queuePortfolioRefresh(){},document:{documentElement:{classList:{remove(){},add(){}}}},console};
  vm.runInNewContext(code.slice(wa,wb),worldctx);
  const oldWorld=worldctx.AL();worldctx.QL();const newWorld=worldctx.yU();ready();await Promise.all([oldWorld,newWorld]);assert.equal(initialized,1);assert.equal(added,0);
  // Even if the engine never signals readiness, the loader releases at 2.5 seconds.
