@@ -15,3 +15,7 @@ Source du comportement des cibles et de leur libération : [documentation Three.
 `node tools/check-empty-room-pass.cjs` exerce les méthodes réelles : une initialisation pour 120 images, aucune rasterisation de la scène vide, aucun redimensionnement plein écran, chemin historique conservé et libération unique des tampons. Les contrôles existants de démarrage, navigation graphique, Rive, défilement et SRI sont conservés dans la CI.
 
 Les scores de référence restent ceux du commit `956f61e` (accueil 27 mobile / 57 ordinateur). Le nouveau score doit être mesuré dans la CI ; aucun gain Lighthouse n’est annoncé avant cette mesure.
+
+## Fond entièrement recouvert
+
+Le compositeur dessine le fond général sous la couche opaque du décor de la chambre. Tant que cette dernière couvre exactement tout le viewport, cette passe de fond ne contribue à aucun pixel visible : elle est désormais exclue du dessin. Au premier déplacement, rétrécissement ou arrêt de la couche, le fond revient dans la même image. Les paramètres et horloges continuent d’être actualisés, donc l’animation reprend sans être figée ou décalée. Aucune suppression en mode historique/debug ; le test vérifie aussi les bandes découvertes de 0,01 pixel.

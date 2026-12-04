@@ -36,3 +36,20 @@ destroy.call({gl:{isDebug:false,scene:{remove(){removed++}},renderer:{instance:{
 assert.equal(disposed,2,'dispose each framebuffer once, including head targets previously leaked on navigation');
 assert.equal(removed,2);
 console.log('PASS: one transparent initialization, zero empty draws in 120 frames, no full-size reallocations, legacy/debug unchanged, complete target cleanup.');
+// A fully opaque plane occludes the base background at scroll zero. Restore it
+// on the first shrinking/moving/inactive frame; never cull legacy/debug output.
+const rendererStart=source.indexOf('class $9');
+const updateStart=source.indexOf('update(){',rendererStart),updateEnd=source.indexOf('resize(){',updateStart);
+const update=vm.runInNewContext('(class {'+source.slice(updateStart,updateEnd)+'})').prototype.update;
+const head={id:'head',staticEmptyDiffuse:true,isRendering:true,renderPlane:{bounds:{left:0,top:0,width:1280,height:800},mesh:{}},renderPipeline(){}};
+const background={id:'background',renderPlane:{mesh:{visible:true}},renderPipeline(){}};
+const pass={gl:{sizes:{width:1280,height:800},world:{scenes:[head,background]},scene:{},camera:{instance:{}}},instance:{setRenderTarget(){},clear(){},render(){}}};
+update.call(pass);assert.equal(background.renderPlane.mesh.visible,false);
+for(const [field,value] of [['width',1279.99],['height',799.99],['left',.01],['top',.01]]){
+ const old=head.renderPlane.bounds[field];head.renderPlane.bounds[field]=value;
+ update.call(pass);assert.equal(background.renderPlane.mesh.visible,true,'any uncovered strip keeps its exact background');head.renderPlane.bounds[field]=old;
+}
+head.isRendering=false;update.call(pass);assert.equal(background.renderPlane.mesh.visible,true);
+head.isRendering=true;head.staticEmptyDiffuse=false;update.call(pass);assert.equal(background.renderPlane.mesh.visible,true);
+head.staticEmptyDiffuse=true;update.call(pass);assert.equal(background.renderPlane.mesh.visible,false,'return to the full room viewport resumes occlusion');
+console.log('PASS: covered background culled only at exact coverage; restored for scrolling, resize, legacy/debug and return navigation.');
