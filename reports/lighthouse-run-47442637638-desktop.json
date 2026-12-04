@@ -1,0 +1,134 @@
+{
+  "source_commit": "e5a0c0c51471f42cb0e624e85ca9fb46d7b75d81",
+  "run_url": "https://github.com/Sosocz/portfolio/actions/runs/47442637638",
+  "device": "desktop",
+  "scope": "Lab audit of the local export; one run per page; accessibility, SEO and best practices are 100, performance gate still fails.",
+  "reports": [
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/calendar/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:04:33.866Z",
+      "scores": {
+        "performance": 0.95,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "1eb0bf1b807ebc67b15e4124409493bfb8a80ccf892f0f43d0e4d42162d7f3bb",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:04:56.437Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "4c6f1a43cfb0986ac5024a3ee9d4cf52bbedfc6646b7eb4f509aad28f756f74d",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/off-track/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:03:54.706Z",
+      "scores": {
+        "performance": 0.73,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "eb52071ca828a8fc06fdbf5a87976e12939cf5d55ba844b22a1bf6ec316a5468",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/projets/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:04:22.860Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "2b41605abf67dcde07f9552cdb03abf542ca4143c1a500b1343abbd3dfd196f0",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:00:52.526Z",
+      "scores": {
+        "performance": 0.4,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "16c01441aa8e15d976b91d18953c2bc0d2f9e201f490ebcd224b4c9f0c4734e2",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/conditions/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:05:06.984Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "3c3e33b96bfd851fe62a545b2f103afcebf27c0abe6c55a7515671633d763132",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/on-track/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:04:08.170Z",
+      "scores": {
+        "performance": 0.9,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "52824aa2c108384361dfae1edb91bcde6fd47781686930be73179b01b0eb42a7",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/confidentialite/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:05:17.405Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "2e0e1db9320912b2ac20490a8ab5ac5bbff1f78334c8d2a3b2ad8a905d851aa7",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/mentions-legales/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:04:45.968Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "7c618c92375a9776921be8ee1e331ee0f963edab73459b6f5e7b12b78bd75f58",
+      "failed_accessibility_audits": []
+    }
+  ]
+}

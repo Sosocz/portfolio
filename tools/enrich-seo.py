@@ -1,9 +1,10 @@
 """Deterministic metadata enrichment; does not serialize or change body markup."""
 from pathlib import Path
 import hashlib, html, json, re
+from datetime import datetime, timezone
 from seo_common import BASE, ROUTES, Page
 ROOT = Path(__file__).resolve().parents[1]
-source_map = {'retrieved_on': '2026-12-04', 'method': 'Owner-authored pages; assertions are self-reported, not independently verified.', 'pages': {}}
+source_map = {'retrieved_at_utc': datetime.now(timezone.utc).isoformat(), 'method': 'Owner-authored pages; assertions are self-reported, not independently verified.', 'pages': {}}
 for route in ROUTES:
     path = ROOT/'dist'/route/'index.html'
     text = path.read_text(); page = Page(text); url = BASE+route

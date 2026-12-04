@@ -19,6 +19,8 @@ Les données structurées reprennent uniquement l’identité et les contenus d�
 
 Sources normatives : [Google, ProfilePage](https://developers.google.com/search/docs/appearance/structured-data/profile-page), [Schema.org WebPage](https://schema.org/WebPage), [sitemaps Google](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview), [robots.txt Google](https://developers.google.com/search/docs/crawling-indexing/robots/intro).
 
+L’ancienne adresse ChatGPT Sites répond 200 et déclare la même URL canonique GitHub. Cette inspection du HTML ne démontre pas à elle seule une redirection exécutée par le navigateur ; aucun réglage de cette ancienne adresse n’a été modifié.
+
 ## Accessibilité et présentation
 
 Les liens dans les paragraphes, listes et blocs de texte disposent d’un soulignement permanent, en plus de leur couleur. Le traitement des cartes, boutons et menus reste distinct. Le focus clavier existant est conservé. Les coordonnées de caméra, modèles, animations, CV et textes professionnels n’ont pas changé.
@@ -60,7 +62,8 @@ Les véritables Keyword Gaps restent `null` : aucun export de positions de péri
 | Priorité | Action | Preuve / condition de validation | Coût externe |
 |---|---|---|---|
 | P0 | Relire cette branche, ses différences et les résultats CI avant toute intégration ou publication. | Neuf pages validées techniquement ; seuils Lighthouse visibles. | 0 $ |
-| P0 | Corriger les échecs d’accessibilité réels, puis tester clavier et liens éditoriaux. | Rapports du run, navigation humaine. Pas de score 100 annoncé avant mesure. | 0 $ |
+| P0 | Préserver le résultat d’accessibilité obtenu et compléter les contrôles clavier humains. | Mesures du 5 décembre : 100/100 sur les neuf pages, mobile et ordinateur. Ce score ne certifie pas WCAG. | 0 $ |
+| P0 | Profiler les tâches longues et le chargement initial avant d’optimiser davantage la 3D ; comparer les rendus et interactions. | Accueil mesuré à 27 mobile / 57 ordinateur ; seuil CI 80 non atteint. Ne pas modifier la caméra ou réduire la qualité sans revue. | 0 $ hors temps de développement |
 | P1 | Après publication autorisée, vérifier sitemap et indexation dans Search Console et Bing Webmaster Tools. | Accès propriétaire non disponible ici ; ne pas créer de compte ni changer DNS en leur absence. Export gratuit réel pour amorcer le suivi. | 0 $ |
 | P1 | Vérifier les informations de contact et mentions existantes ; ne pas créer une entreprise fictive. | Portfolio personnel, éditeur et hébergement déjà renseignés. Pas de SIRET ou d’adresse privée ajoutés. | 0 $ |
 | P1 | Détailler les études de cas existantes AD/Intune/Zabbix : problème, architecture, étapes, résultat vérifiable, limites. | Travaux et captures personnels réels, anonymisés. Éviter la répétition du CV et du bloc supprimé. | 0 $ |
@@ -69,3 +72,7 @@ Les véritables Keyword Gaps restent `null` : aucun export de positions de péri
 | P3 | Prioriser de nouveaux contenus ou liens selon exports de positions/backlinks et citations réelles. | Données manquantes : pas de liste de domaines à prospecter inventée ni d’achat de liens. | 0 $ par défaut |
 
 Le suivi ne promet pas un rang Google/Bing, une mention par une IA ou un rich result. Les citations IA seront conservées avec prompt, modèle/version, date, pays, fichier de réponse et URL citée ; une absence dans une réponse n’est pas une absence générale.
+
+## Vérification finale du 5 décembre
+
+11 tests réussis, contrôle technique des neuf pages et intégrité des scripts validés, historique chaîné vérifié. Lighthouse atteint 100 en accessibilité/SEO/bonnes pratiques sur neuf pages, mobile et ordinateur. Le seuil de performance reste en échec ; détail et limites dans `lighthouse-results-2026-12-04.md`. Les exports Google/Bing, mesures de citations IA et données de liens entrants restent manquants. Leur suivi est prêt à recevoir des observations réelles ; aucun classement ou backlink n’est déduit des pages publiques.
