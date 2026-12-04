@@ -18,6 +18,11 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm test
+      - run: node tools/check-empty-room-pass.cjs
+      - run: node tools/check-graphics-demand.cjs
+      - run: node tools/check-runtime-performance.cjs
+      - run: node tools/check-room-first-load.cjs
+      - run: node tools/check-startup.cjs
       - run: python tools/audit-seo.py --output reports/ci/source-audit.json
       - run: node tools/check-seo.cjs
       - run: python tools/seo_history.py data/history

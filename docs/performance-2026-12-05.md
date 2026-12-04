@@ -1,0 +1,17 @@
+# Optimisation sans changement de rendu — 5 décembre 2026
+
+La chambre conserve ses modèles, textures, animations, caméra et lancement automatique. Aucun déploiement n’est effectué ; les changements sont commités dans la branche de revue.
+
+## Passe transparente de l’ancien portrait
+
+En mode chambre, les anciens objets tête/casque sont déjà inactifs. Pourtant le moteur effaçait et préparait encore une cible plein écran pour une scène vide à chaque image. Sa texture est constante et transparente. Elle est désormais initialisée une fois dans une cible 1×1 et réutilisée, sans modifier le shader qui la lit, les autres effets, la définition du canvas ou le rendu de la chambre. Le chemin historique/debug garde ses dimensions et sa passe complète.
+
+La navigation libère aussi la cible `defaultRenderTarget` du portrait : seul `renderTarget` était libéré auparavant. Cela évite de conserver ce tampon GPU lors des allers-retours entre pages.
+
+Source du comportement des cibles et de leur libération : [documentation Three.js](https://threejs.org/docs/pages/RenderTarget.html). L’optimisation porte sur une texture uniforme, pas sur une réduction de résolution des images visibles.
+
+## Validation
+
+`node tools/check-empty-room-pass.cjs` exerce les méthodes réelles : une initialisation pour 120 images, aucune rasterisation de la scène vide, aucun redimensionnement plein écran, chemin historique conservé et libération unique des tampons. Les contrôles existants de démarrage, navigation graphique, Rive, défilement et SRI sont conservés dans la CI.
+
+Les scores de référence restent ceux du commit `956f61e` (accueil 27 mobile / 57 ordinateur). Le nouveau score doit être mesuré dans la CI ; aucun gain Lighthouse n’est annoncé avant cette mesure.
