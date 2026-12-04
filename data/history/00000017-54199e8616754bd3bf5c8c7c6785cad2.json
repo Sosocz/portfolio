@@ -1,0 +1,11 @@
+{
+  "sequence": 17,
+  "captured_at": "2026-12-04T22:57:39.976317+00:00",
+  "kind": "clarification",
+  "previous_sha256": "3ca0bf1c2140a5c87ca69682c834f37d5828b34f97b8447a8e43d47be5152fca",
+  "payload": {
+    "event_sequence": 12,
+    "note": "js_redirect_to_github in entrypoint capture only tested the presence of the target URL string, including in robots/sitemap. It does not prove execution of a JavaScript redirect. A separate HTML inspection records canonical/robots and location.replace presence."
+  },
+  "sha256": "97160334789ebb421f108fedd2c3f040d3cff459e50d16719d3b2442894e40b3"
+}

@@ -1,0 +1,19 @@
+{
+  "sequence": 21,
+  "captured_at": "2026-12-04T23:01:49.197250+00:00",
+  "kind": "competitor-basket-update",
+  "previous_sha256": "87bae0937e68fc05a36d6f87fb0818677df010bfe3da9eb9ca679c2d7c9900da",
+  "payload": {
+    "active_competitors": [
+      "https://portfolio.jasir.fr/",
+      "https://agaborit.fr/",
+      "https://fonseca.alwaysdata.net/",
+      "https://portfoliolouisdeniel.com/",
+      "https://bastien-boucaud.fr/"
+    ],
+    "replaced": "https://camara-m.fr/",
+    "replacement": "https://agaborit.fr/",
+    "reason": "France criterion: Camara public pages did not confirm location; Gaborit publicly identifies Efrei Paris. Earlier captures retained but excluded from the final five-profile comparison."
+  },
+  "sha256": "387e57605433a54a0ad4e463f9afaf39a1463a8a0c7c40b8252ffe5c8a333aa2"
+}

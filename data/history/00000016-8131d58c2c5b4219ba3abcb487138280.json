@@ -1,0 +1,21 @@
+{
+  "sequence": 16,
+  "captured_at": "2026-12-04T22:57:39.973488+00:00",
+  "kind": "legacy-url-inspection",
+  "previous_sha256": "65270cfe6b9a12b40fd1795aa227d9de247d543359749684b990c04f426092de",
+  "payload": {
+    "url": "https://sofiane-portfolio.assyah-m.chatgpt.site/",
+    "status": 200,
+    "canonical": [
+      "https://sosocz.github.io/portfolio/"
+    ],
+    "robots": [
+      "index,follow"
+    ],
+    "refresh": [],
+    "has_location_replace": false,
+    "has_target_url": true,
+    "scope": "HTML inspection only, redirect execution not tested"
+  },
+  "sha256": "3ca0bf1c2140a5c87ca69682c834f37d5828b34f97b8447a8e43d47be5152fca"
+}

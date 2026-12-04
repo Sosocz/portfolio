@@ -35,12 +35,14 @@ Les rapports sont conservés dans GitHub Actions (90 jours, nom unique par run/t
 
 ## Cinq portfolios comparables en France
 
+Sélection finale : Lyon pour Jâsir, EFREI Paris pour Aurélien, Reims pour Erwan Fonseca, Paris/Yvelines pour Louis, Toulouse pour Bastien, d’après leurs propres pages. Le profil Camara, exploré initialement, a été écarté faute de localisation française confirmable ; ses captures restent dans l’historique, hors panier actif.
+
 Échantillon de profils SISR/infrastructure en début de parcours ; ce ne sont pas les cinq premiers résultats Google. La sélection porte sur leur spécialité et leur contenu public. Les pages ci-dessous sont pertinentes dans l’échantillon observé ; leurs meilleures performances en trafic, positions ou backlinks ne sont pas connues.
 
 | Portfolio | Pages à étudier | Sujets constatés sur les pages publiques |
 |---|---|---|
 | [Jâsir Bounini-Ghourabi](https://portfolio.jasir.fr/) | [Projets personnels](https://portfolio.jasir.fr/projets-personnels.html), [projet professionnel](https://portfolio.jasir.fr/projet-professionnel.html) | Homelab, Proxmox, automatisation, CrowdSec, Prometheus/Grafana. |
-| [Mamadou Camara](https://camara-m.fr/) | [Projets Bachelor](https://camara-m.fr/category/projet-bachelor-3-cyber/), accueil | Infrastructure sécurisée, Terraform/Ansible et Proxmox. La page « projets personnels » observée apporte peu de matière technique. |
+| [Aurélien Gaborit](https://agaborit.fr/) | Accueil, sections « Synthèse E5 » et projets E6 | EFREI Paris ; infrastructure hybride, AD, Hyper-V, Proxmox, Prometheus/Grafana et documentation de missions. |
 | [Fonseca](https://fonseca.alwaysdata.net/) | Accueil et ses liens documentaires | Windows/Linux, Active Directory, Zabbix, Proxmox et CrowdSec. Les fichiers Office ne sont pas assimilés à des pages HTML ni classés par trafic. |
 | [Louis Deniel](https://portfoliolouisdeniel.com/) | Accueil, sections de projets et documentations | Active Directory, GLPI, Zabbix, RADIUS/802.1X, Wazuh et Snort. Les captures n’établissent pas les performances des documents liés. |
 | [Bastien Boucaud](https://bastien-boucaud.fr/) | Accueil et catalogue de projets | VLAN, VPN site à site, Windows Server et formation SISR. Les deux pages de projets capturées sont peu textuelles : aucune supériorité éditoriale ou SEO n’est déduite. |
@@ -49,7 +51,7 @@ Des instantanés horodatés conservent les URL, statuts, empreintes et sujets ob
 
 ## Gaps : ce qui est établi et ce qui manque
 
-Comparaison lexicale des neuf pages HTML du portfolio avec les pages publiques retenues : Proxmox, Terraform, CrowdSec, Prometheus/Grafana, RADIUS/802.1X et Wazuh apparaissent chez certains pairs sans occurrence dans cet échantillon de pages HTML de Sofiane. Les PDF et dépôts liés ne sont pas inclus dans cette recherche de termes. Ce sont des **pistes de contenu**, pas des mots-clés positionnés ni des compétences à ajouter au CV. Ansible, Intune, Entra ID, PowerShell, Zabbix, GLPI et Active Directory sont déjà présents : il n’y a pas lieu de les présenter comme absents.
+Comparaison lexicale des neuf pages HTML du portfolio avec les pages publiques retenues : Proxmox, CrowdSec, Prometheus/Grafana, RADIUS/802.1X et Wazuh apparaissent chez certains pairs sans occurrence dans cet échantillon de pages HTML de Sofiane. Les PDF et dépôts liés ne sont pas inclus dans cette recherche de termes. Ce sont des **pistes de contenu**, pas des mots-clés positionnés ni des compétences à ajouter au CV. Ansible, Intune, Entra ID, PowerShell, Zabbix, GLPI et Active Directory sont déjà présents : il n’y a pas lieu de les présenter comme absents.
 
 Les véritables Keyword Gaps restent `null` : aucun export de positions de périmètre commun n’a été fourni. Les Backlink Gaps restent `null` : aucun index de liens entrants commun n’est disponible. Les liens sortants d’un concurrent ne prouvent pas quels sites le citent. Aucune valeur n’est remplacée par zéro. `tools/seo-gaps.py` calcule les écarts sur des imports comparables (même moteur, pays, appareil, période, métrique et source ; même index pour les backlinks) et rappelle que l’absence dans un export partiel ne prouve pas l’absence sur le Web.
 
@@ -62,7 +64,7 @@ Les véritables Keyword Gaps restent `null` : aucun export de positions de péri
 | P1 | Après publication autorisée, vérifier sitemap et indexation dans Search Console et Bing Webmaster Tools. | Accès propriétaire non disponible ici ; ne pas créer de compte ni changer DNS en leur absence. Export gratuit réel pour amorcer le suivi. | 0 $ |
 | P1 | Vérifier les informations de contact et mentions existantes ; ne pas créer une entreprise fictive. | Portfolio personnel, éditeur et hébergement déjà renseignés. Pas de SIRET ou d’adresse privée ajoutés. | 0 $ |
 | P1 | Détailler les études de cas existantes AD/Intune/Zabbix : problème, architecture, étapes, résultat vérifiable, limites. | Travaux et captures personnels réels, anonymisés. Éviter la répétition du CV et du bloc supprimé. | 0 $ |
-| P2 | Examiner un lab Proxmox/IaC ou Wazuh uniquement si Sofiane l’a réellement réalisé et peut le montrer. | Écart lexical observé chez les pairs ; aucune demande SEO chiffrée établie. | 0 $ hors temps personnel |
+| P2 | Examiner un lab Proxmox, supervision ou Wazuh uniquement si Sofiane l’a réellement réalisé et peut le montrer. | Écart lexical observé chez les pairs ; aucune demande SEO chiffrée établie. | 0 $ hors temps personnel |
 | P2 | Consolider les liens depuis les profils existants GitHub/LinkedIn et les projets réellement publiés. | Vérifier chaque page source et lien cible ; pas de campagne envoyée automatiquement. | 0 $ |
 | P3 | Prioriser de nouveaux contenus ou liens selon exports de positions/backlinks et citations réelles. | Données manquantes : pas de liste de domaines à prospecter inventée ni d’achat de liens. | 0 $ par défaut |
 

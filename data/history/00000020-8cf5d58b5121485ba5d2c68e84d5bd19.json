@@ -1,0 +1,56 @@
+{
+  "sequence": 20,
+  "captured_at": "2026-12-04T23:01:29.835993+00:00",
+  "kind": "public-content-capture",
+  "previous_sha256": "2ef37a15f97286181d3fc5cf76ffb7dc6a62032756ce9c825be054e8f0ded181",
+  "payload": {
+    "site": "https://agaborit.fr/",
+    "captured_at": "2026-12-04T23:01:21.183063+00:00",
+    "pages": [
+      {
+        "url": "https://agaborit.fr/",
+        "final_url": "https://agaborit.fr/",
+        "status": 200,
+        "sha256": "d3b73ee5d0ea2be0696b67a0f850622217509baf72fceb79035f8d58f3a56af1",
+        "title": "Aurélien GABORIT | Portfolio SISR",
+        "canonical": [],
+        "topics_observed": [
+          "proxmox",
+          "wireguard",
+          "prometheus",
+          "grafana",
+          "glpi",
+          "active directory",
+          "vpn"
+        ],
+        "links": [
+          "https://agaborit.fr/",
+          "https://agaborit.fr/#blocs",
+          "https://agaborit.fr/#experience",
+          "https://agaborit.fr/#hero",
+          "https://agaborit.fr/#parcours",
+          "https://agaborit.fr/#setec-global",
+          "https://agaborit.fr/#skills",
+          "https://agaborit.fr/#veille",
+          "https://agaborit.fr/cv.pdf",
+          "https://agaborit.fr/e6-1.pdf",
+          "https://agaborit.fr/e6-2.pdf",
+          "https://infohub.delltechnologies.com/en-us/l/powerscale-best-practices-for-semiconductor-eda-design-environments/inline-data-reduction-28/",
+          "https://www.delltechnologies.com/asset/en-us/products/storage/industry-market/h12395-wp-powerscale-onefs-smartdedupe.pdf",
+          "https://www.delltechnologies.com/asset/en-us/products/storage/industry-market/h17549-wp-powerscale-onefs-inline-data-reduction.pdf"
+        ]
+      }
+    ],
+    "errors": [],
+    "rankings": null,
+    "backlinks": null,
+    "best_performing_page": null,
+    "robots": {
+      "url": "https://agaborit.fr/robots.txt",
+      "final_url": "https://agaborit.fr/robots.txt",
+      "status": 200,
+      "sha256": "8fa3036c68bfcbd32365f6225d24333264093b7cd38d306e106b4dbdc934fd5b"
+    }
+  },
+  "sha256": "87bae0937e68fc05a36d6f87fb0818677df010bfe3da9eb9ca679c2d7c9900da"
+}

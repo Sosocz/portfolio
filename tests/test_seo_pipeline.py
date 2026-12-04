@@ -32,10 +32,9 @@ class HistoryTests(unittest.TestCase):
         records=[{'owner':o,'keyword':'intune','position':2,'position_metric':'serp_organic_rank','engine':engine,'country':'FR','device':'mobile','period':'2026-12','source_url':'https://example.org/export'} for o,engine in [('sofiane','google'),('other','bing')]]
         with self.assertRaises(ValueError):gaps.gaps({'keywords':records})
     def test_only_evidenced_backlinks_qualify(self):
-        r=gaps.gaps({'backlinks':[{'owner':'peer','referring_domain':'example.org','referring_page':'https://example.org/article','target_url':'https://peer.example/project','index':'live','period':'2026-12','source_url':'https://example.org/export'}]})
+        r=gaps.gaps({'owners_observed':['sofiane','peer'],'backlinks':[{'owner':'peer','referring_domain':'example.org','referring_page':'https://example.org/article','target_url':'https://peer.example/project','index':'live','period':'2026-12','source_url':'https://example.org/export'}]})
         self.assertEqual(len(r['backlink_gaps']),1)
 
-if __name__=='__main__':unittest.main()
 
 class ImportTests(unittest.TestCase):
     def importer(self):
@@ -52,3 +51,10 @@ class ImportTests(unittest.TestCase):
             folder=Path(d);source=folder/'export.json'
             source.write_text(json.dumps({'source_url':'https://example.org/export','observed_at':'2026-12-01T10:00:00Z','records':[{'prompt':'Fixture only','model':'fixture','model_version':'test','country':'FR','response_file':str(folder/'missing.txt'),'cited_url':None}]}))
             with self.assertRaises(ValueError):self.importer().ingest(source,'ai-citations',folder/'history',folder/'cache')
+
+class ObservationScopeTests(unittest.TestCase):
+    def test_missing_own_export_is_unknown_not_zero(self):
+        data={'backlinks':[{'owner':'peer','referring_domain':'example.org'}]}
+        self.assertIsNone(gaps.gaps(data)['backlink_gaps'])
+
+if __name__=='__main__':unittest.main()

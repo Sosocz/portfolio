@@ -29,5 +29,8 @@ main p a, main li a, .w-richtext a, .text-body a, .text-body-lg-brier a,
   text-decoration-skip-ink: auto;
 }
 
-/* The Société Générale date sits on the dark horizontal panel. */
-[data-page="off-track"] .off-t-horiz-title-w .text-descriptor {color:#afb5c0}
+/* The same date has a light mobile canvas and a dark desktop panel. */
+[data-page="off-track"] .off-t-horiz-title-w .text-descriptor {color:#555b66}
+@media (min-width:992px){
+  [data-page="off-track"] .off-t-horiz-title-w .text-descriptor {color:#afb5c0}
+}

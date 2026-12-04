@@ -5,6 +5,10 @@ from pathlib import Path
 def gaps(data):
     result={'limitations':['No absence inferred outside the imported observation scope.','A ranking export is not a complete keyword universe.'],'keyword_gaps':None,'backlink_gaps':None}
     keywords=data.get('keywords');links=data.get('backlinks')
+    if keywords is not None and not any(r.get('owner')=='sofiane' for r in keywords) and 'sofiane' not in data.get('owners_observed',[]):
+        keywords=None;result['limitations'].append('Own keyword observation missing; gap calculation withheld.')
+    if links is not None and not any(r.get('owner')=='sofiane' for r in links) and 'sofiane' not in data.get('owners_observed',[]):
+        links=None;result['limitations'].append('Own backlink observation missing; gap calculation withheld.')
     if keywords is not None:
         # Same engine, country, device, date window and source are required.
         scopes={(r['engine'],r['country'],r['device'],r['period'],r['source_url'],r['position_metric']) for r in keywords}
