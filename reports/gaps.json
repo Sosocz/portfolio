@@ -1,0 +1,9 @@
+{
+  "limitations": [
+    "No absence inferred outside the imported observation scope.",
+    "A ranking export is not a complete keyword universe."
+  ],
+  "keyword_gaps": null,
+  "backlink_gaps": null,
+  "status": "not_measured"
+}
