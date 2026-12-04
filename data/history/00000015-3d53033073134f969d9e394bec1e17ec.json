@@ -1,0 +1,11 @@
+{
+  "sequence": 15,
+  "captured_at": "2026-12-04T22:56:07.143192+00:00",
+  "kind": "clarification",
+  "previous_sha256": "c7d48c69f6ea7df6970fc2459975afc67f81b92fd001ec7942935041b4f9a608",
+  "payload": {
+    "event_sequence": 13,
+    "note": "The local quality-run snapshot used the base Git commit while uncommitted changes were being reviewed. Its static audit reports concern the working copy, not pristine commit 94411fb. Actual Lighthouse measurements are separately tied to CI commit 4b5098a."
+  },
+  "sha256": "65270cfe6b9a12b40fd1795aa227d9de247d543359749684b990c04f426092de"
+}

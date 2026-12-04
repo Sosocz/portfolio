@@ -29,10 +29,26 @@ class HistoryTests(unittest.TestCase):
     def test_missing_data_is_not_zero(self):
         r=gaps.gaps({});self.assertIsNone(r['keyword_gaps']);self.assertIsNone(r['backlink_gaps'])
     def test_mismatched_scopes_rejected(self):
-        records=[{'owner':o,'keyword':'intune','position':2,'engine':engine,'country':'FR','device':'mobile','period':'2026-12','source_url':'https://example.org/export'} for o,engine in [('sofiane','google'),('other','bing')]]
+        records=[{'owner':o,'keyword':'intune','position':2,'position_metric':'serp_organic_rank','engine':engine,'country':'FR','device':'mobile','period':'2026-12','source_url':'https://example.org/export'} for o,engine in [('sofiane','google'),('other','bing')]]
         with self.assertRaises(ValueError):gaps.gaps({'keywords':records})
     def test_only_evidenced_backlinks_qualify(self):
         r=gaps.gaps({'backlinks':[{'owner':'peer','referring_domain':'example.org','referring_page':'https://example.org/article','target_url':'https://peer.example/project','index':'live','period':'2026-12','source_url':'https://example.org/export'}]})
         self.assertEqual(len(r['backlink_gaps']),1)
 
 if __name__=='__main__':unittest.main()
+
+class ImportTests(unittest.TestCase):
+    def importer(self):
+        spec=importlib.util.spec_from_file_location('ingest',ROOT/'tools/import-observations.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
+    def test_import_deduplicates_and_preserves_observed_date(self):
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d);source=folder/'export.json'
+            source.write_text(json.dumps({'source_url':'https://example.org/export','observed_at':'2026-12-01T10:00:00Z','records':[{'owner':'sofiane','keyword':'example fixture','position':None,'position_metric':'average_position','engine':'google','country':'FR','device':'mobile','period':'2026-11'}]}))
+            m=self.importer();m.ingest(source,'rankings',folder/'history',folder/'cache')
+            result=m.ingest(source,'rankings',folder/'history',folder/'cache')
+            self.assertIn('duplicate',result);self.assertEqual(verify(folder/'history')[0],1)
+    def test_citation_without_response_evidence_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d);source=folder/'export.json'
+            source.write_text(json.dumps({'source_url':'https://example.org/export','observed_at':'2026-12-01T10:00:00Z','records':[{'prompt':'Fixture only','model':'fixture','model_version':'test','country':'FR','response_file':str(folder/'missing.txt'),'cited_url':None}]}))
+            with self.assertRaises(ValueError):self.importer().ingest(source,'ai-citations',folder/'history',folder/'cache')

@@ -1,0 +1,78 @@
+{
+  "sequence": 3,
+  "captured_at": "2026-12-04T22:49:13.982350+00:00",
+  "kind": "public-content-capture",
+  "previous_sha256": "7bf546fd429a95aef245d8aa0b7707e228637e223f8a647dc102e134760ad714",
+  "payload": {
+    "site": "https://fonseca.alwaysdata.net/",
+    "captured_at": "2026-12-04T22:44:52.979208+00:00",
+    "errors": [],
+    "rankings": null,
+    "backlinks": null,
+    "best_performing_page": null,
+    "raw_capture_sha256": "9adeceae89f710e5c7265b0c2a68314eb68793c12828d89aa92c29252204128a",
+    "capture_scope": "Public metadata and topics only; original local captures retained separately, not republished.",
+    "robots": {
+      "url": "https://fonseca.alwaysdata.net/robots.txt",
+      "status": 404
+    },
+    "pages": [
+      {
+        "url": "https://fonseca.alwaysdata.net/",
+        "final_url": "https://fonseca.alwaysdata.net/",
+        "status": 200,
+        "sha256": "53f8b97da5e0ed7713ccc1bc834553eb08c9470752313f0b9df11d12abb870e2",
+        "canonical": [],
+        "links": [
+          "https://fonseca.alwaysdata.net/",
+          "https://fonseca.alwaysdata.net/#about",
+          "https://fonseca.alwaysdata.net/#hero",
+          "https://fonseca.alwaysdata.net/#projects",
+          "https://fonseca.alwaysdata.net/#skills",
+          "https://fonseca.alwaysdata.net/#stages",
+          "https://fonseca.alwaysdata.net/docs/Apache_guacamole.docx",
+          "https://fonseca.alwaysdata.net/docs/BTS.pdf",
+          "https://fonseca.alwaysdata.net/docs/CYBERCLICKER.zip",
+          "https://fonseca.alwaysdata.net/docs/Projet1_LAMP.docx",
+          "https://fonseca.alwaysdata.net/docs/Projet2_CrowdSec.docx",
+          "https://fonseca.alwaysdata.net/docs/ProxmoxVE.docx",
+          "https://fonseca.alwaysdata.net/docs/SIO.pdf",
+          "https://fonseca.alwaysdata.net/docs/Zabbix.docx"
+        ],
+        "title": "Portfolio BTS SIO SISR | Administrateur Réseau",
+        "topics_observed": [
+          "proxmox",
+          "crowdsec",
+          "powershell",
+          "zabbix",
+          "active directory",
+          "cisco"
+        ],
+        "eligible_for_comparison": true
+      },
+      {
+        "url": "https://fonseca.alwaysdata.net/docs/Projet1_LAMP.docx",
+        "final_url": "https://fonseca.alwaysdata.net/docs/Projet1_LAMP.docx",
+        "status": 200,
+        "sha256": "21185edfef9b7eaa5e78cbfe084d43ff5aff548047b151a6b527e139240076ff",
+        "canonical": [],
+        "links": [],
+        "title": null,
+        "topics_observed": [],
+        "eligible_for_comparison": false
+      },
+      {
+        "url": "https://fonseca.alwaysdata.net/docs/Projet2_CrowdSec.docx",
+        "final_url": "https://fonseca.alwaysdata.net/docs/Projet2_CrowdSec.docx",
+        "status": 200,
+        "sha256": "79864344d706d9fa6c13dfc1b6a3a7df5fd2662a330d748f6d2640a2dc63a53e",
+        "canonical": [],
+        "links": [],
+        "title": null,
+        "topics_observed": [],
+        "eligible_for_comparison": false
+      }
+    ]
+  },
+  "sha256": "175153c0c790bc7cbbeae4e876b3b5ebb80a2d3504744f3b82083cc27c14fcab"
+}

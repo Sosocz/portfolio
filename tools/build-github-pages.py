@@ -16,7 +16,7 @@ if destination.exists():
     raise SystemExit('Choose a new output directory; existing files are preserved.')
 shutil.copytree(source, destination)
 roots = [p.name for p in source.iterdir()]
-prefix = re.compile(r'''(?<=["'(])/(?!/|portfolio/)(?=(?:''' + '|'.join(re.escape(p) for p in roots) + r''')(?:[/"'?#)]|$))''')
+prefix = re.compile(r'''(?<=["'(,\s])/(?!/|portfolio/)(?=(?:''' + '|'.join(re.escape(p) for p in roots) + r''')(?:[/"'?#)]|$))''')
 for file in destination.rglob('*'):
     if file.suffix not in {'.html', '.js', '.css', '.json', '.gltf', '.svg'}:
         continue

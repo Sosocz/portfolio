@@ -58,6 +58,7 @@ jobs:
             reports/lighthouse
             .lighthouseci
           retention-days: 90
+          include-hidden-files: true
   history:
     # Persist only trusted default-branch runs/manual runs; never execute PR code
     # with a write token. This branch is separate from GitHub Pages.

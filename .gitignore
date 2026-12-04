@@ -14,3 +14,4 @@ reports/lighthouse/
 reports/ci/
 .quality-build/
 data/history/.append.lock
+reports/private-capture-history/

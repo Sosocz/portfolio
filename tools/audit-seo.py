@@ -6,6 +6,11 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def audit(root):
     errors=[]; pages=[]; descriptions=[]
+    for candidate in root.rglob('index.html'):
+        route=candidate.parent.relative_to(root).as_posix()
+        route='' if route=='.' else route+'/'
+        robot=','.join(Page(candidate.read_text()).meta.get('robots',[]))
+        if 'noindex' not in robot and route not in ROUTES: errors.append('New indexable route needs sitemap/provenance/Lighthouse coverage: '+route)
     provenance=json.loads((ROOT/'data/seo/schema-sources.json').read_text())['pages']
     for route in ROUTES:
         p=Page((root/route/'index.html').read_text()); issues=[]

@@ -1,0 +1,125 @@
+{
+  "sequence": 6,
+  "captured_at": "2026-12-04T22:49:13.990727+00:00",
+  "kind": "public-content-capture",
+  "previous_sha256": "714ab434349e33bae48e3ad22e96be1ec3d520717cec871de90eed6bc795e073",
+  "payload": {
+    "site": "https://sosocz.github.io/portfolio/",
+    "captured_at": "2026-12-04T22:46:09.687208+00:00",
+    "errors": [],
+    "rankings": null,
+    "backlinks": null,
+    "best_performing_page": null,
+    "raw_capture_sha256": "5483cd0e88650e86f962257794e43831d72588f165dcadf0c8aac014fc4f8756",
+    "capture_scope": "Public metadata and topics only; original local captures retained separately, not republished.",
+    "robots": {
+      "url": "https://sosocz.github.io/robots.txt",
+      "final_url": "https://sosocz.github.io/robots.txt",
+      "status": 200,
+      "sha256": "a1bb2bf7a4729e3f45c123702a9f62521b92a8779c35c00dc60385361ad58f25"
+    },
+    "pages": [
+      {
+        "url": "https://sosocz.github.io/portfolio/",
+        "final_url": "https://sosocz.github.io/portfolio/",
+        "status": 200,
+        "sha256": "aff20b8bb45924c26d150288c214c9fc9ca650405f736a705ef608e74a4d56de",
+        "canonical": [
+          "https://sosocz.github.io/portfolio/"
+        ],
+        "links": [
+          "https://app.hackthebox.com/users/3594825?profile-top-tab=machines&ownership-period=1M&profile-bottom-tab=prolabs",
+          "https://github.com/Sosocz",
+          "https://sosocz.github.io/portfolio/",
+          "https://sosocz.github.io/portfolio/#portfolio-main",
+          "https://sosocz.github.io/portfolio/assets/documents/CV_Sofiane_Ghazal.pdf?v=c31c37c72438",
+          "https://sosocz.github.io/portfolio/calendar",
+          "https://sosocz.github.io/portfolio/cliptw-studio/",
+          "https://sosocz.github.io/portfolio/cliptw-studio/conditions/",
+          "https://sosocz.github.io/portfolio/cliptw-studio/confidentialite/",
+          "https://sosocz.github.io/portfolio/mentions-legales/",
+          "https://sosocz.github.io/portfolio/off-track",
+          "https://sosocz.github.io/portfolio/on-track",
+          "https://sosocz.github.io/portfolio/projets/",
+          "https://www.credly.com/users/sofiane-ghazal",
+          "https://www.linkedin.com/in/sofiane-g-926008448",
+          "mailto:sofiane.ghazal2@gmail.com"
+        ],
+        "title": "Sofiane Ghazal — Technicien Systèmes & Réseaux · Support N2",
+        "topics_observed": [
+          "intune",
+          "active directory",
+          "cisco"
+        ],
+        "eligible_for_comparison": true
+      },
+      {
+        "url": "https://sosocz.github.io/portfolio/projets/",
+        "final_url": "https://sosocz.github.io/portfolio/projets/",
+        "status": 200,
+        "sha256": "4f9f4048d1a8dc01006c4b0c14d416f01f17ce7d2d1cdb17d588d2c96329feef",
+        "canonical": [
+          "https://sosocz.github.io/portfolio/projets/"
+        ],
+        "links": [
+          "https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_intro.html",
+          "https://github.com/Sosocz",
+          "https://learn.microsoft.com/en-us/windows-server/failover-clustering/create-failover-cluster",
+          "https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-scenarios-windows-server-active-directory",
+          "https://owasp.org/projects/asvs",
+          "https://sosocz.github.io/portfolio/",
+          "https://sosocz.github.io/portfolio/assets/documents/CV_Sofiane_Ghazal.pdf?v=c31c37c72438",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/ECF_Sofiane_Portfolio.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/ECF_Sofiane_Portfolio.pdf#page=15",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/ECF_Sofiane_Portfolio.pdf#page=29",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/ECF_Sofiane_Portfolio.pdf#page=39",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/ECF_Sofiane_Portfolio.pdf#page=56",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/ECF_Sofiane_Portfolio.pdf#page=60",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/ECF_Sofiane_Portfolio.pdf#page=65",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/ECF_Sofiane_Portfolio.pdf#page=78",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_01_Contexte_infrastructure.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_02_Plan_IP_et_routage.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_03_Service_DHCP.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_04_Docker_services.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_05_Hardening_SSH_Fail2ban.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_06_GLPI_ITSM.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_07_HAProxy_HA.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_08_Active_Directory.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_09_VPN_securise_PKI.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_10_Analyse_ARP.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_11_Proxy_Squid_ACL.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_12_Nagios_supervision.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_13_VLAN_interVLAN.pdf",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_14_Projets_Sofiane.zip",
+          "https://sosocz.github.io/portfolio/assets/projects/docs/bts/BTS_14_Service_DNS.pdf",
+          "https://sosocz.github.io/portfolio/projets/#bachelor",
+          "https://sosocz.github.io/portfolio/projets/#bts",
+          "https://sosocz.github.io/portfolio/projets/#ecf-ad",
+          "https://sosocz.github.io/portfolio/projets/#ecf-zabbix",
+          "https://sosocz.github.io/portfolio/projets/#ingenierie",
+          "https://sosocz.github.io/portfolio/projets/#personnels",
+          "https://sosocz.github.io/portfolio/projets/#portfolio-main",
+          "https://sosocz.github.io/portfolio/projets/#realisations",
+          "https://sosocz.github.io/portfolio/projets/#reseau-hsrp",
+          "https://sosocz.github.io/portfolio/projets/#selection"
+        ],
+        "title": null,
+        "topics_observed": [
+          "ansible",
+          "wireguard",
+          "snort",
+          "entra id",
+          "microsoft 365",
+          "powershell",
+          "zabbix",
+          "glpi",
+          "active directory",
+          "cisco",
+          "vpn"
+        ],
+        "eligible_for_comparison": true
+      }
+    ]
+  },
+  "sha256": "a5faad504f10e6087ef62196c2a4a41757d331de32a6e4fb6f165bc7c8b04e0e"
+}

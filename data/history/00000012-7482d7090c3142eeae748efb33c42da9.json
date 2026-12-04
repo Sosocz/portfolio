@@ -1,0 +1,37 @@
+{
+  "sequence": 12,
+  "captured_at": "2026-12-04T22:50:30.120205+00:00",
+  "kind": "live-crawl-entrypoints",
+  "previous_sha256": "3dd080144673a03095ccd56c662ef56ec6bfe3f9bf8267cd54adf60f033db8e9",
+  "payload": [
+    {
+      "url": "https://sosocz.github.io/robots.txt",
+      "status": 200,
+      "final_url": "https://sosocz.github.io/robots.txt",
+      "excerpt": "User-agent: *\nAllow: /\nSitemap: https://sosocz.github.io/portfolio/sitemap.xml\n",
+      "js_redirect_to_github": true
+    },
+    {
+      "url": "https://sosocz.github.io/portfolio/robots.txt",
+      "status": 200,
+      "final_url": "https://sosocz.github.io/portfolio/robots.txt",
+      "excerpt": "User-agent: *\r\nAllow: /\r\nSitemap: https://sosocz.github.io/portfolio/sitemap.xml\r\n",
+      "js_redirect_to_github": true
+    },
+    {
+      "url": "https://sosocz.github.io/portfolio/sitemap.xml",
+      "status": 200,
+      "final_url": "https://sosocz.github.io/portfolio/sitemap.xml",
+      "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\r\n  <url><loc>https://sosocz.github.io/portfolio/</loc></url>\r\n  <url><loc>https://sosocz.github.io/portfolio/off-track/</loc></url>\r\n  <url><loc>https://sosocz.github.io/portfolio/on-track/</loc></url>\r\n  <url><loc>https://sosocz.github.io/portfolio/projets/</loc></url>\r\n  <url><loc>https://sosocz.github.io/portfolio/calendar/</loc></url>\r\n  <url><loc>https://sosocz.github.io/portfolio/mentions-legales/</loc></url>\r\n</urlset>\r\n",
+      "js_redirect_to_github": true
+    },
+    {
+      "url": "https://sofiane-portfolio.assyah-m.chatgpt.site/",
+      "status": 200,
+      "final_url": "https://sofiane-portfolio.assyah-m.chatgpt.site/",
+      "excerpt": null,
+      "js_redirect_to_github": true
+    }
+  ],
+  "sha256": "bfce54f793ffa9b5c9dbeabd8a6d333f2875809f2700004138039d08f5c85c26"
+}

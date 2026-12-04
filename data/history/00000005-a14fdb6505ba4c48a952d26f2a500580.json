@@ -1,0 +1,117 @@
+{
+  "sequence": 5,
+  "captured_at": "2026-12-04T22:49:13.986636+00:00",
+  "kind": "public-content-capture",
+  "previous_sha256": "88b6c39ccf1ac12eaeef3fa0ce83e1181e27f75af813a56b531e32249532e153",
+  "payload": {
+    "site": "https://bastien-boucaud.fr/",
+    "captured_at": "2026-12-04T22:44:52.980127+00:00",
+    "errors": [],
+    "rankings": null,
+    "backlinks": null,
+    "best_performing_page": null,
+    "raw_capture_sha256": "85023dd95df2287385bf21c7b7b3d12bbb288b8a112b29074cd9364268cab15f",
+    "capture_scope": "Public metadata and topics only; original local captures retained separately, not republished.",
+    "robots": {
+      "url": "https://bastien-boucaud.fr/robots.txt",
+      "status": 404
+    },
+    "pages": [
+      {
+        "url": "https://bastien-boucaud.fr/",
+        "final_url": "https://bastien-boucaud.fr/",
+        "status": 200,
+        "sha256": "b9611bf2da3ba4a04f97ad2e52c70f0df6d99eb921abca3f8f1d3cb3a342c87b",
+        "canonical": [],
+        "links": [
+          "https://bastien-boucaud.fr/",
+          "https://bastien-boucaud.fr/#Campus",
+          "https://bastien-boucaud.fr/#accueil",
+          "https://bastien-boucaud.fr/#apropos",
+          "https://bastien-boucaud.fr/#competences",
+          "https://bastien-boucaud.fr/#contact",
+          "https://bastien-boucaud.fr/#projets",
+          "https://bastien-boucaud.fr/#veille",
+          "https://bastien-boucaud.fr/ANSSI.html",
+          "https://bastien-boucaud.fr/ASSETS/CV.pdf",
+          "https://bastien-boucaud.fr/ASSETS/Dossier de Veille informationnelle technologique.pdf",
+          "https://bastien-boucaud.fr/ASSETS/SIO_attestation entreprise_E5_BOUCAUD Bastien.pdf",
+          "https://bastien-boucaud.fr/ASSETS/Tableausynt.pdf",
+          "https://bastien-boucaud.fr/CHU.html",
+          "https://bastien-boucaud.fr/CNIL.html",
+          "https://bastien-boucaud.fr/MLD.html",
+          "https://bastien-boucaud.fr/Onetip.html",
+          "https://bastien-boucaud.fr/Pokedex/index.html",
+          "https://bastien-boucaud.fr/Projet1.html",
+          "https://bastien-boucaud.fr/Projet2.html",
+          "https://bastien-boucaud.fr/RGPD.html",
+          "https://bastien-boucaud.fr/api.html",
+          "https://bastien-boucaud.fr/charte.html",
+          "https://bastien-boucaud.fr/cisco1.html",
+          "https://bastien-boucaud.fr/de.html",
+          "https://bastien-boucaud.fr/infosup.html",
+          "https://bastien-boucaud.fr/melee.html",
+          "https://bastien-boucaud.fr/memory.html",
+          "https://bastien-boucaud.fr/mentions.html",
+          "https://bastien-boucaud.fr/python.html",
+          "https://bastien-boucaud.fr/stage.html",
+          "https://bastien-boucaud.fr/ws.html",
+          "https://www.instagram.com/bastien___bcd/",
+          "https://www.linkedin.com/in/bastien-boucaud/",
+          "mailto:bastienb@quaak.fr",
+          "tel:+33668959831"
+        ],
+        "title": "Portfolio BTS SIO SISR - BOUCAUD Bastien",
+        "topics_observed": [
+          "cisco",
+          "vpn"
+        ],
+        "eligible_for_comparison": true
+      },
+      {
+        "url": "https://bastien-boucaud.fr/Projet1.html",
+        "final_url": "https://bastien-boucaud.fr/Projet1.html",
+        "status": 200,
+        "sha256": "26a2b92a29ad0524c02ecb87c5515632835af933f61945e4a8d82067199c3df1",
+        "canonical": [],
+        "links": [
+          "https://bastien-boucaud.fr/ASSETS/PROJET1.pdf",
+          "https://bastien-boucaud.fr/index.html",
+          "https://bastien-boucaud.fr/index.html#Campus",
+          "https://bastien-boucaud.fr/index.html#accueil",
+          "https://bastien-boucaud.fr/index.html#accueuil",
+          "https://bastien-boucaud.fr/index.html#apropos",
+          "https://bastien-boucaud.fr/index.html#competences",
+          "https://bastien-boucaud.fr/index.html#contact",
+          "https://bastien-boucaud.fr/index.html#projets",
+          "https://bastien-boucaud.fr/index.html#veille"
+        ],
+        "title": null,
+        "topics_observed": [],
+        "eligible_for_comparison": true
+      },
+      {
+        "url": "https://bastien-boucaud.fr/Projet2.html",
+        "final_url": "https://bastien-boucaud.fr/Projet2.html",
+        "status": 200,
+        "sha256": "6ea028b5788898884fe94a7b00b0961b10da84f600c9e506a40c53dfd1097819",
+        "canonical": [],
+        "links": [
+          "https://bastien-boucaud.fr/index.html",
+          "https://bastien-boucaud.fr/index.html#Campus",
+          "https://bastien-boucaud.fr/index.html#accueil",
+          "https://bastien-boucaud.fr/index.html#accueuil",
+          "https://bastien-boucaud.fr/index.html#apropos",
+          "https://bastien-boucaud.fr/index.html#competences",
+          "https://bastien-boucaud.fr/index.html#contact",
+          "https://bastien-boucaud.fr/index.html#projets",
+          "https://bastien-boucaud.fr/index.html#veille"
+        ],
+        "title": null,
+        "topics_observed": [],
+        "eligible_for_comparison": true
+      }
+    ]
+  },
+  "sha256": "714ab434349e33bae48e3ad22e96be1ec3d520717cec871de90eed6bc795e073"
+}

@@ -7,7 +7,7 @@ def gaps(data):
     keywords=data.get('keywords');links=data.get('backlinks')
     if keywords is not None:
         # Same engine, country, device, date window and source are required.
-        scopes={(r['engine'],r['country'],r['device'],r['period'],r['source_url']) for r in keywords}
+        scopes={(r['engine'],r['country'],r['device'],r['period'],r['source_url'],r['position_metric']) for r in keywords}
         if len(scopes)>1: raise ValueError('Keyword exports must use identical observation scopes')
         own={r['keyword'].casefold() for r in keywords if r['owner']=='sofiane' and r['position'] is not None}
         result['keyword_gaps']=[r for r in keywords if r['owner']!='sofiane' and r['position'] is not None and r['keyword'].casefold() not in own]

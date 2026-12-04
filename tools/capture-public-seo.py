@@ -10,6 +10,7 @@ from seo_history import append
 ROOT=Path(__file__).resolve().parents[1]
 UA='SofianePortfolioAudit/1.0'
 LIMIT=2_000_000
+TOPICS=['ansible','terraform','proxmox','crowdsec','wireguard','prometheus','grafana','radius','802.1x','wazuh','snort','intune','entra id','microsoft 365','powershell','zabbix','glpi','active directory','cisco','vpn']
 
 def fetch(url):
     req=request.Request(url,headers={'User-Agent':UA,'Accept':'text/html,application/xml,text/plain'})
@@ -25,7 +26,7 @@ def capture_site(base):
     result={'site':base,'captured_at':datetime.now(timezone.utc).isoformat(),'pages':[],'errors':[], 'rankings':None,'backlinks':None,'best_performing_page':None}
     rp=robotparser.RobotFileParser();robots_url=urljoin(base,'/robots.txt')
     try:
-        robots=fetch(robots_url);rp.parse(robots['text'].splitlines());result['robots']=robots
+        robots=fetch(robots_url);rp.parse(robots['text'].splitlines());result['robots']={k:v for k,v in robots.items() if k!='text'}
     except error.HTTPError as e:
         if e.code==404:rp.parse([]);result['robots']={'url':robots_url,'status':404}
         else:result['errors'].append('robots unavailable: '+str(e));return result
@@ -33,7 +34,7 @@ def capture_site(base):
     def grab(url):
         if not rp.can_fetch(UA,url):raise ValueError('Disallowed by robots.txt')
         raw=fetch(url);page=Page(raw.pop('text'))
-        raw.update({'title':page.title,'headings':page.headings,'canonical':page.canonical,'description':page.meta.get('description',[]),'visible_text':page.visible_text[:40000],'links':page.absolute_links(url)[:250]})
+        raw.update({'title':page.title,'canonical':page.canonical,'topics_observed':[t for t in TOPICS if t in page.visible_text.casefold()],'links':page.absolute_links(url)[:250]})
         return raw
     try:
         home=grab(base);result['pages'].append(home)
@@ -45,7 +46,7 @@ def capture_site(base):
             score=sum(term in u.path.lower() for term in ['projet','project','documentation','atelier','realisation','competence'])
             if score:candidates.append((-score,link))
         for _,url in sorted(candidates)[:2]:
-            try:result['pages'].append(grab(url))
+            try:child=grab(url);child['title']=None;result['pages'].append(child)
             except Exception as e:result['errors'].append(url+': '+str(e))
     except Exception as e:result['errors'].append(str(e))
     return result

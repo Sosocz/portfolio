@@ -1,0 +1,111 @@
+{
+  "sequence": 1,
+  "captured_at": "2026-12-04T22:49:13.972943+00:00",
+  "kind": "public-content-capture",
+  "previous_sha256": null,
+  "payload": {
+    "site": "https://portfolio.jasir.fr/",
+    "captured_at": "2026-12-04T22:44:52.978265+00:00",
+    "errors": [],
+    "rankings": null,
+    "backlinks": null,
+    "best_performing_page": null,
+    "raw_capture_sha256": "c431596aa76f23750aba6b45a08c1b8c69e085f70e8043829808b2a0acab1cdf",
+    "capture_scope": "Public metadata and topics only; original local captures retained separately, not republished.",
+    "robots": {
+      "url": "https://portfolio.jasir.fr/robots.txt",
+      "final_url": "https://portfolio.jasir.fr/robots.txt",
+      "status": 200,
+      "sha256": "baaf17cf1aa057c6d6ae6076532655797a86e5b322a3f13436bb77011df47934"
+    },
+    "pages": [
+      {
+        "url": "https://portfolio.jasir.fr/",
+        "final_url": "https://portfolio.jasir.fr/",
+        "status": 200,
+        "sha256": "f1928b95595f3215a96f4120d982208e318037ed00aeb6902cc8d91cdeadb3b6",
+        "canonical": [
+          "https://jasir-portfolio.fr/"
+        ],
+        "links": [
+          "https://github.com/Jassoff",
+          "https://portfolio.jasir.fr/ap.html",
+          "https://portfolio.jasir.fr/assets/cv/cv_jasir_bounini-ghourabi.pdf",
+          "https://portfolio.jasir.fr/contact.html",
+          "https://portfolio.jasir.fr/cv.html",
+          "https://portfolio.jasir.fr/cv.html#certifications",
+          "https://portfolio.jasir.fr/index.html",
+          "https://portfolio.jasir.fr/projet-professionnel.html",
+          "https://portfolio.jasir.fr/projets-personnels.html",
+          "https://portfolio.jasir.fr/stages.html",
+          "https://portfolio.jasir.fr/synthese-e4.html",
+          "https://portfolio.jasir.fr/tp.html",
+          "https://portfolio.jasir.fr/veille.html",
+          "https://www.linkedin.com/in/jasir-bounini-ghourabi/",
+          "mailto:contact@jasir.fr"
+        ],
+        "title": "Jâsir Bounini-Ghourabi | Admin Sys & Réseaux - Portfolio BTS SIO",
+        "topics_observed": [
+          "proxmox",
+          "wireguard",
+          "entra id",
+          "microsoft 365",
+          "powershell",
+          "glpi",
+          "active directory",
+          "cisco",
+          "vpn"
+        ],
+        "eligible_for_comparison": true
+      },
+      {
+        "url": "https://portfolio.jasir.fr/projet-professionnel.html",
+        "final_url": "https://portfolio.jasir.fr/projet-professionnel.html",
+        "status": 200,
+        "sha256": "2bcadb7bead517e3c6042a9364f66b076461de48a6f3e986a9fe23dc8337f57b",
+        "canonical": [
+          "https://portfolio.jasir.fr/projet-professionnel.html"
+        ],
+        "links": [
+          "https://portfolio.jasir.fr/contact.html",
+          "https://portfolio.jasir.fr/index.html"
+        ],
+        "title": null,
+        "topics_observed": [
+          "ansible",
+          "proxmox",
+          "wireguard",
+          "intune",
+          "active directory"
+        ],
+        "eligible_for_comparison": true
+      },
+      {
+        "url": "https://portfolio.jasir.fr/projets-personnels.html",
+        "final_url": "https://portfolio.jasir.fr/projets-personnels.html",
+        "status": 200,
+        "sha256": "5271f3d09bc3e3f8f31df4222a9d07d031469acc3b16e97c2b61ea4e16f8ded3",
+        "canonical": [
+          "https://portfolio.jasir.fr/projets-personnels.html"
+        ],
+        "links": [
+          "https://github.com/Jassoff",
+          "https://portfolio.jasir.fr/contact.html",
+          "https://portfolio.jasir.fr/index.html"
+        ],
+        "title": null,
+        "topics_observed": [
+          "ansible",
+          "proxmox",
+          "crowdsec",
+          "wireguard",
+          "prometheus",
+          "grafana",
+          "vpn"
+        ],
+        "eligible_for_comparison": true
+      }
+    ]
+  },
+  "sha256": "524d6aa7c1631593913604c3d95d38f659704922bea0f5c9dd1c424003da319d"
+}
