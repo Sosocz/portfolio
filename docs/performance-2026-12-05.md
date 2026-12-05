@@ -27,3 +27,20 @@ Les blocs Meshopt sont désormais décodés dans un worker local, avec exactemen
 `node tools/check-room-worker.mjs` compare les 570 blocs décodés dans un vrai thread avec la géométrie d’origine et teste l’absence de détachement des entrées ainsi que les replis après indisponibilité, erreur, arrêt et expiration. La caméra, les matériaux, textures, UV et animations restent identiques. [API Meshopt et décodage asynchrone](https://github.com/zeux/meshoptimizer/blob/master/js/README.md).
 
 Les blocs prêts en même temps sont regroupés dans un transfert : le test des 570 blocs vérifie un seul envoi au worker, au lieu d’un message par bloc. Cela évite de multiplier les tâches de messages sur le fil d’affichage.
+
+## Mesures intermédiaires conservées
+
+| Version | Accueil mobile | Accueil ordinateur | Interprétation |
+|---|---:|---:|---|
+| Référence `956f61e` | 27 | 57 | Audit précédent, une mesure par appareil. |
+| Cible transparente `a4f52ca` | 27 | 57 | Pas de hausse du score global démontrée. |
+| Fond masqué `8b313b5` | non mesuré ici | 55 | Une mesure ordinateur ; ne pas attribuer deux points de variation à une cause sans répétitions contrôlées. |
+| Worker `425f02c` | 27 | 55 | Accessibilité/SEO/bonnes pratiques restent à 100 sur neuf pages et deux appareils. |
+
+Les trois étapes sont archivées dans `reports/performance-stages-20261205.json` et ajoutées à la chaîne d’historique, sans remplacer les anciennes mesures. Le coût d’une texture uniforme et le nombre de messages évités sont vérifiés par les tests ; cela ne prouve pas une amélioration du score global ou des FPS sur tous les appareils. La dernière version regroupe les transferts ; sa mesure doit rester distincte.
+
+L’aperçu local n’était pas joignable depuis le navigateur distant. La validation s’appuie sur les tests du code réel, la comparaison des 570 blocs et les rapports Lighthouse ; une comparaison visuelle interactive sur une machine avec GPU matériel n’est pas déclarée comme effectuée. Les résultats du serveur local non compressé et d’un environnement dont le GPU matériel n’a pas été vérifié ne sont pas des mesures terrain de GitHub Pages.
+
+## Dernière mesure mobile, version regroupée
+
+Commit `60b42ce` : 100/100 en accessibilité, SEO et bonnes pratiques sur les neuf pages ; accueil à 27 en performance (LCP 21,2 s, TBT 24 180 ms). La comparaison avec les étapes précédentes ne démontre pas une amélioration globale de performance. L’objectif 80 reste non atteint ; les gains de travail évité et le décodage hors du fil de rendu ne doivent pas être présentés comme une fluidité garantie. Les nouveaux tests passent et la géométrie décodée reste identique. La mesure ordinateur de cette version est traitée séparément.
