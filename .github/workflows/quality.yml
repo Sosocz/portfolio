@@ -19,6 +19,8 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm test
       - run: node tools/check-empty-room-pass.cjs
+      - run: node tools/check-room-worker.mjs
+      - run: node tools/check-room-meshopt.mjs
       - run: node tools/check-graphics-demand.cjs
       - run: node tools/check-runtime-performance.cjs
       - run: node tools/check-room-first-load.cjs

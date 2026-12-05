@@ -1,4 +1,7 @@
 import {MeshoptDecoder} from '../assets/meshopt_decoder.js';
+import {createRoomMeshoptDecoder} from './room-meshopt-async.js';
+const roomDecoder=createRoomMeshoptDecoder();
+addEventListener('pagehide',()=>roomDecoder.dispose(),{once:true});
 
 const asset=path=>new URL(path,document.baseURI).href;
 async function loadPacked(loader,modelName,bufferName,meshopt=false){
@@ -11,7 +14,7 @@ async function loadPacked(loader,modelName,bufferName,meshopt=false){
     :packed;
   const url=URL.createObjectURL(new Blob([binary]));
   model.buffers[0].uri=url;
-  if(meshopt)loader.setMeshoptDecoder(MeshoptDecoder);
+  if(meshopt)loader.setMeshoptDecoder(roomDecoder);
   try{return await loader.parseAsync(JSON.stringify(model),new URL('./',document.baseURI).href)}
   finally{URL.revokeObjectURL(url)}
 }
