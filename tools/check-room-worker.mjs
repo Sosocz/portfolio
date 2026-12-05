@@ -8,13 +8,14 @@ const model=JSON.parse(fs.readFileSync(new URL('chambre-sxsx.meshopt.gltf',root)
 const original=JSON.parse(fs.readFileSync(new URL('chambre-sxsx.optimized.gltf',root)));
 const packed=zlib.gunzipSync(fs.readFileSync(new URL('chambre-sxsx.meshopt.bin.gz',root)));
 const raw=zlib.gunzipSync(fs.readFileSync(new URL('chambre-sxsx.bin.gz',root)));
+let postedBatches=0;
 class BrowserWorkerBridge{
  constructor(url){
   this.worker=new Worker(new URL('./room-worker-node.mjs',import.meta.url),{workerData:{url:url.href}});
   this.worker.on('message',data=>this.onmessage?.({data}));
   this.worker.on('error',error=>this.onerror?.({error,preventDefault(){}}));
  }
- postMessage(data,transfer){this.worker.postMessage(data,transfer)}
+ postMessage(data,transfer){postedBatches++;this.worker.postMessage(data,transfer)}
  terminate(){return this.worker.terminate()}
 }
 const decoder=createRoomMeshoptDecoder(BrowserWorkerBridge);
@@ -26,6 +27,7 @@ try{
   const output=await decoder.decodeGltfBufferAsync(ext.count,ext.byteStride,source,ext.mode,ext.filter);
   assert.equal(Buffer.compare(output,raw.subarray(before.byteOffset||0,(before.byteOffset||0)+before.byteLength)),0,'worker view '+i);
  }));
+ assert.equal(postedBatches,1,'all concurrently ready geometry views share one transfer batch');
  assert(packed.byteLength>0,'transfers must never detach shared original geometry');
 }finally{decoder.dispose()}
 const view=model.bufferViews[0],ext=view.extensions.EXT_meshopt_compression,before=original.bufferViews[0];

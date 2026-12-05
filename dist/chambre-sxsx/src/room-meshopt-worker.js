@@ -4,11 +4,15 @@ MeshoptDecoder.ready.then(()=>self.postMessage({type:'ready'})).catch(error=>{
   self.postMessage({type:'startup-error',error:String(error)});
 });
 self.onmessage=async({data})=>{
-  if(data.type!=='decode')return;
-  try{
-    await MeshoptDecoder.ready;
-    const output=new Uint8Array(data.count*data.size);
-    MeshoptDecoder.decodeGltfBuffer(output,data.count,data.size,data.source,data.mode,data.filter);
-    self.postMessage({type:'decoded',id:data.id,output},[output.buffer]);
-  }catch(error){self.postMessage({type:'decode-error',id:data.id,error:String(error)})}
+  if(data.type!=='decode-batch')return;
+  await MeshoptDecoder.ready;
+  const items=[],buffers=[];
+  for(const job of data.jobs){
+    try{
+      const output=new Uint8Array(job.count*job.size);
+      MeshoptDecoder.decodeGltfBuffer(output,job.count,job.size,job.source,job.mode,job.filter);
+      items.push({id:job.id,output});buffers.push(output.buffer);
+    }catch(error){items.push({id:job.id,error:String(error)})}
+  }
+  self.postMessage({type:'decoded-batch',items},buffers);
 };

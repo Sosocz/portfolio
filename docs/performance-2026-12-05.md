@@ -25,3 +25,5 @@ Le compositeur dessine le fond général sous la couche opaque du décor de la c
 Les blocs Meshopt sont désormais décodés dans un worker local, avec exactement le même décodeur et les mêmes octets. Un seul worker limite la concurrence sur les appareils modestes. Si le navigateur ne le permet pas, si son démarrage échoue ou si une opération expire, le décodage local historique reprend ; les fichiers originaux de secours sont conservés. Le worker est terminé en quittant le document.
 
 `node tools/check-room-worker.mjs` compare les 570 blocs décodés dans un vrai thread avec la géométrie d’origine et teste l’absence de détachement des entrées ainsi que les replis après indisponibilité, erreur, arrêt et expiration. La caméra, les matériaux, textures, UV et animations restent identiques. [API Meshopt et décodage asynchrone](https://github.com/zeux/meshoptimizer/blob/master/js/README.md).
+
+Les blocs prêts en même temps sont regroupés dans un transfert : le test des 570 blocs vérifie un seul envoi au worker, au lieu d’un message par bloc. Cela évite de multiplier les tâches de messages sur le fil d’affichage.

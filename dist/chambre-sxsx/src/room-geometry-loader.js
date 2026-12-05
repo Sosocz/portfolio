@@ -1,5 +1,5 @@
 import {MeshoptDecoder} from '../assets/meshopt_decoder.js';
-import {createRoomMeshoptDecoder} from './room-meshopt-async.js';
+import {createRoomMeshoptDecoder} from './room-meshopt-async.js?v=batch-20261205';
 const roomDecoder=createRoomMeshoptDecoder();
 addEventListener('pagehide',()=>roomDecoder.dispose(),{once:true});
 
