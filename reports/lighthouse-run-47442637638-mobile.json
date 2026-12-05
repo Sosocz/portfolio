@@ -1,0 +1,136 @@
+{
+  "source_commit": "e5a0c0c51471f42cb0e624e85ca9fb46d7b75d81",
+  "run_url": "https://github.com/Sosocz/portfolio/actions/runs/47442637638",
+  "device": "mobile",
+  "scope": "Lab audit of the local export; one run per page; intermediate contrast fix was insufficient on mobile.",
+  "reports": [
+    {
+      "device": "mobile",
+      "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/conditions/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:00:51.819Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "6d7b087bbaa54aa5279f83275ee49f0f8ccd4418f2a400fe2715967a68d5f049",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "mobile",
+      "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:00:41.826Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "7a1ca20e65966c59868b9b32993239f8c545e44a185e4f22c4c704ae8aeb6e34",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "mobile",
+      "url": "http://127.0.0.1:4173/portfolio/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:57:42.177Z",
+      "scores": {
+        "performance": 0.27,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "8ffd0c2577a2a2c61771b1bd6aa8deee2e62f4cbcdeac45f3ba686eaf4519526",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "mobile",
+      "url": "http://127.0.0.1:4173/portfolio/off-track/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:59:46.725Z",
+      "scores": {
+        "performance": 0.62,
+        "accessibility": 0.96,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "e115d8cdc4a6cab7954e7219c477902e3c4bdfda91fa92d7dbfcbeada39519c9",
+      "failed_accessibility_audits": [
+        "color-contrast"
+      ]
+    },
+    {
+      "device": "mobile",
+      "url": "http://127.0.0.1:4173/portfolio/calendar/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:00:20.768Z",
+      "scores": {
+        "performance": 0.56,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "91f4a9e9dede2988a8e05689bcbba0a09b6751d34071e8ebd854139df3cf0074",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "mobile",
+      "url": "http://127.0.0.1:4173/portfolio/projets/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:00:10.405Z",
+      "scores": {
+        "performance": 0.93,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "c8f2ca3418c1be8b18c2e4000a68de603d13b984985b19a48203119bc6edee43",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "mobile",
+      "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/confidentialite/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:01:01.833Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "e68332a19787962f01fd0f9393eada721f17a1aaf50a2a107841a5fb881e9b58",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "mobile",
+      "url": "http://127.0.0.1:4173/portfolio/mentions-legales/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:00:31.917Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "92e7c1897e419ab2120a2388390684f983fb90e5fbad764d4d18a9de313df116",
+      "failed_accessibility_audits": []
+    },
+    {
+      "device": "mobile",
+      "url": "http://127.0.0.1:4173/portfolio/on-track/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:59:58.077Z",
+      "scores": {
+        "performance": 0.71,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "f2cb1b7416dd81cf3d1afe5e293904346a3f212a98435f02edcc9dca913ade98",
+      "failed_accessibility_audits": []
+    }
+  ]
+}

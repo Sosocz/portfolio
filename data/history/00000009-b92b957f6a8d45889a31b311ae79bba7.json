@@ -1,0 +1,56 @@
+{
+  "sequence": 9,
+  "captured_at": "2026-12-04T22:49:13.996313+00:00",
+  "kind": "public-content-capture",
+  "previous_sha256": "8938b6bdcebb45754ba86d613c2d62884bce56694c3da07e36f5c1e532a3ba79",
+  "payload": {
+    "site": "https://fonseca.alwaysdata.net/",
+    "captured_at": "2026-12-04T22:46:19.161606+00:00",
+    "errors": [],
+    "rankings": null,
+    "backlinks": null,
+    "best_performing_page": null,
+    "raw_capture_sha256": "86e9ce132bfe906d26dcde985c54ae6de93c2b4888ac0b69b4af1c9e439c5d18",
+    "capture_scope": "Public metadata and topics only; original local captures retained separately, not republished.",
+    "robots": {
+      "url": "https://fonseca.alwaysdata.net/robots.txt",
+      "status": 404
+    },
+    "pages": [
+      {
+        "url": "https://fonseca.alwaysdata.net/",
+        "final_url": "https://fonseca.alwaysdata.net/",
+        "status": 200,
+        "sha256": "53f8b97da5e0ed7713ccc1bc834553eb08c9470752313f0b9df11d12abb870e2",
+        "canonical": [],
+        "links": [
+          "https://fonseca.alwaysdata.net/",
+          "https://fonseca.alwaysdata.net/#about",
+          "https://fonseca.alwaysdata.net/#hero",
+          "https://fonseca.alwaysdata.net/#projects",
+          "https://fonseca.alwaysdata.net/#skills",
+          "https://fonseca.alwaysdata.net/#stages",
+          "https://fonseca.alwaysdata.net/docs/Apache_guacamole.docx",
+          "https://fonseca.alwaysdata.net/docs/BTS.pdf",
+          "https://fonseca.alwaysdata.net/docs/CYBERCLICKER.zip",
+          "https://fonseca.alwaysdata.net/docs/Projet1_LAMP.docx",
+          "https://fonseca.alwaysdata.net/docs/Projet2_CrowdSec.docx",
+          "https://fonseca.alwaysdata.net/docs/ProxmoxVE.docx",
+          "https://fonseca.alwaysdata.net/docs/SIO.pdf",
+          "https://fonseca.alwaysdata.net/docs/Zabbix.docx"
+        ],
+        "title": "Portfolio BTS SIO SISR | Administrateur Réseau",
+        "topics_observed": [
+          "proxmox",
+          "crowdsec",
+          "powershell",
+          "zabbix",
+          "active directory",
+          "cisco"
+        ],
+        "eligible_for_comparison": true
+      }
+    ]
+  },
+  "sha256": "5956baacb559f7971d2648ffb39e3c5bac875e7c129aded247a5311fb12b0bc0"
+}

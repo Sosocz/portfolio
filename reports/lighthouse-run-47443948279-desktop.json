@@ -1,0 +1,135 @@
+{
+  "source_commit": "956f61ee812228cd191060bea532bf12460d691b",
+  "run_url": "https://github.com/Sosocz/portfolio/actions/runs/47443948279",
+  "event": "pull_request",
+  "device": "desktop",
+  "scope": "Lab audit of the local export from the same proposed source; one run per page; accessibility, SEO and best practices 100 across all nine pages. Performance gate 80 still fails.",
+  "reports": [
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/projets/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:10:36.122Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "0a47d2095694c23eceb58d7ad8f370902b9ce1b8eddb89c1736d5bf9ab9057d3",
+      "runtimeError": null
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:11:09.216Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "95f85dcb4f0b7671e478dc7d72dfb7a174bc76d8ec906985aa239c202008896c",
+      "runtimeError": null
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/calendar/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:10:46.945Z",
+      "scores": {
+        "performance": 0.96,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "855efe391d4ee00c29fe5438a60b60172cdce6b711545660380a7de9e8caba05",
+      "runtimeError": null
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/mentions-legales/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:10:58.825Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "c1f6de81eb9d8e691f7598b1fab5d32ae1370f225d28eb1c1c8e9d46da6a9d56",
+      "runtimeError": null
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:07:06.589Z",
+      "scores": {
+        "performance": 0.57,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "5b5a5bccf15d7c1137a8c76752cff57b0555a52301a9db3e0af20ca7b0dd4426",
+      "runtimeError": null
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/on-track/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:10:21.700Z",
+      "scores": {
+        "performance": 0.9,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "5c28871b9bb39e7f3dabbef7f9e63adf512753c3a54d0b98060e9b790fb14fd5",
+      "runtimeError": null
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/confidentialite/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:11:29.749Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "fa277efbd3f29e237cc30add14ac4635c8f6bb34a4df29c7c80690cbec2cac9c",
+      "runtimeError": null
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/conditions/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:11:19.525Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "ef813809b8d33624b37aa381de6872f9cfb9ef926f1f423ad69bc83c2f71f957",
+      "runtimeError": null
+    },
+    {
+      "device": "desktop",
+      "url": "http://127.0.0.1:4173/portfolio/off-track/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T23:10:08.502Z",
+      "scores": {
+        "performance": 0.73,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "7cff0dc141eba8cc8bf2694bfddef1ff2f1968648d7f761d1e7ba46a0fde6405",
+      "runtimeError": null
+    }
+  ]
+}

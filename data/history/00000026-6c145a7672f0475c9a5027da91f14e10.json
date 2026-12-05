@@ -1,0 +1,303 @@
+{
+  "sequence": 26,
+  "captured_at": "2026-12-05T00:13:18.512150+00:00",
+  "kind": "measured-performance-stage",
+  "previous_sha256": "8f700cabc392e2cb245ae5359d9aca3e74d1a55c62a65982981576e87f03aaf3",
+  "payload": {
+    "stage": "constant-transparent",
+    "source_commit": "a4f52cad8610d58596072579e8111ccda8e52623",
+    "run_url": "https://github.com/Sosocz/portfolio/actions/runs/47449686592",
+    "scope": "One lab run per page/device; static export, uncompressed local server and software graphics. No statistically demonstrated speedup.",
+    "reports": [
+      {
+        "url": "http://127.0.0.1:4173/portfolio/",
+        "device": "mobile",
+        "fetchTime": "2026-12-04T23:49:30.329Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 0.27,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 21480.9056,
+        "tbt_ms": 20134.011800000015,
+        "report_sha256": "4ff9194e4f31bb75e9c21ca6cbaf23aeb85b9de66b015d93dfe4d261d3a350f3",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/projets/",
+        "device": "mobile",
+        "fetchTime": "2026-12-04T23:52:00.181Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 0.92,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 2703.7084,
+        "tbt_ms": 0,
+        "report_sha256": "e0482c89d40fbe2b7cf61a610736ac67b12e00f587e55476c137e9eb3c560c90",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/on-track/",
+        "device": "mobile",
+        "fetchTime": "2026-12-04T23:51:47.730Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 0.71,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 3753.1180999999997,
+        "tbt_ms": 169,
+        "report_sha256": "5bbd6e033a7c7d71754231dcd08ee540ae5b7fb04632b35a81c62ee9b4cf6d70",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/off-track/",
+        "device": "mobile",
+        "fetchTime": "2026-12-04T23:51:36.208Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 0.62,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 20776.3033,
+        "tbt_ms": 85,
+        "report_sha256": "552549c748188d9fe003407915733c3306182281d3a8f010e4bd9bb42a261ba7",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/mentions-legales/",
+        "device": "mobile",
+        "fetchTime": "2026-12-04T23:52:21.946Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 903.0368000000001,
+        "tbt_ms": 0,
+        "report_sha256": "e7a649bb08b3e32dd0acfa5f765fb7a3f444e7c12c1c80c181f5fe899605a76a",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/",
+        "device": "mobile",
+        "fetchTime": "2026-12-04T23:52:31.937Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 751.2213999999999,
+        "tbt_ms": 0,
+        "report_sha256": "adf8e6c4c17a307a4ae8fd44dc941d701abef95f48260b4bfe1af1e758474f1a",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/conditions/",
+        "device": "mobile",
+        "fetchTime": "2026-12-04T23:52:41.894Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 751.0452,
+        "tbt_ms": 0,
+        "report_sha256": "6270c34e3e1342f36bac2b68cf46a9c782dac0cecab1ee7c33764fa0d34b9814",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/calendar/",
+        "device": "mobile",
+        "fetchTime": "2026-12-04T23:52:10.765Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 0.9,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 2702.3891999999996,
+        "tbt_ms": 51.5,
+        "report_sha256": "e9381236108a81f544e8b43552eaea4ccd2cf5f268364ef349e65c788046c449",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/confidentialite/",
+        "device": "mobile",
+        "fetchTime": "2026-12-04T23:52:51.867Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 751.0968,
+        "tbt_ms": 0,
+        "report_sha256": "84123498c55746897df968c64db2e3e8f17162ac3c1026b047c0ba8fe7c4cd6a",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/",
+        "device": "desktop",
+        "fetchTime": "2026-12-04T23:49:23.776Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 0.57,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 1165.6059999999995,
+        "tbt_ms": 5390.89775,
+        "report_sha256": "12232cf80f03cb9f860065df800f5f303ceb3b9744ad169c61496ed666951a19",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/conditions/",
+        "device": "desktop",
+        "fetchTime": "2026-12-04T23:52:56.497Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 201.59910000000002,
+        "tbt_ms": 0,
+        "report_sha256": "279388e396cc4ff8ed5f1fbc28ea59fb92181371249c3bc8521ec0e7c4c80cf6",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/calendar/",
+        "device": "desktop",
+        "fetchTime": "2026-12-04T23:52:25.174Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 0.83,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 1693.4790238786018,
+        "tbt_ms": 0,
+        "report_sha256": "f394fcdeff0a2ff67193266c4069612298cec495b8c3674b5458d898766eab37",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/mentions-legales/",
+        "device": "desktop",
+        "fetchTime": "2026-12-04T23:52:36.539Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 244.4169,
+        "tbt_ms": 0,
+        "report_sha256": "243e8dbebc0befcebe864b871753d42a598581d70f335bbaae7d424d2e5c3de6",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/",
+        "device": "desktop",
+        "fetchTime": "2026-12-04T23:52:46.496Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 202.04590000000002,
+        "tbt_ms": 0,
+        "report_sha256": "afe2f098ece2a6b951445f64bf886d33b465804776769d59128809d6303d7aaf",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/off-track/",
+        "device": "desktop",
+        "fetchTime": "2026-12-04T23:51:48.842Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 0.74,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 3612.0921000000008,
+        "tbt_ms": 18,
+        "report_sha256": "e264467c4b592401ed0f79b62116742c94df1d6439bfdb9a1ec6ec3e2cf49e57",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/cliptw-studio/confidentialite/",
+        "device": "desktop",
+        "fetchTime": "2026-12-04T23:53:06.578Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 201.1277,
+        "tbt_ms": 0,
+        "report_sha256": "dbfccbb90dc89a7ced58c7847ff5b5e26c35772addb917fe3a6a7b42eccd9def",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/projets/",
+        "device": "desktop",
+        "fetchTime": "2026-12-04T23:52:14.759Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 563.2256756066995,
+        "tbt_ms": 0,
+        "report_sha256": "ba8ba90636f1cbb3843e48819cb6254b3b7ef07bd3aac423e97af6c0a0742c31",
+        "runtimeError": null
+      },
+      {
+        "url": "http://127.0.0.1:4173/portfolio/on-track/",
+        "device": "desktop",
+        "fetchTime": "2026-12-04T23:52:01.267Z",
+        "lighthouseVersion": "13.6.0",
+        "scores": {
+          "performance": 0.91,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "lcp_ms": 762.4161999999999,
+        "tbt_ms": 51,
+        "report_sha256": "b997d484fa10294f76be0c24c6c645e58497d56f2458ea7e25902b00346b49af",
+        "runtimeError": null
+      }
+    ]
+  },
+  "sha256": "26fbce12d5ecb93dd63608f3f160b2dbb8104f0bf1d38745087b89cfd304b87f"
+}

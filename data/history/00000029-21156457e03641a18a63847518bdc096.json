@@ -1,0 +1,15 @@
+{
+  "sequence": 29,
+  "captured_at": "2026-12-05T00:17:18.793092+00:00",
+  "kind": "clarification",
+  "previous_sha256": "0d78313b712460697a76f1b7e1ad5fba7dad916986204b561be4eb1f260e4281",
+  "payload": {
+    "event_sequences": [
+      26,
+      27,
+      28
+    ],
+    "note": "The phrase software graphics in these scope labels describes an assumption about the hosted CI runner, not a recorded GPU renderer measurement. GPU vendor/renderer were not captured. Lighthouse scores, LCP/TBT values and report hashes are the actual collected data."
+  },
+  "sha256": "2d54b48cbbd9ba33ac38d815e4faa898a6ab425cc6a95245ec1d7ab0ea17fac5"
+}

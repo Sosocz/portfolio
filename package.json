@@ -1,0 +1,6 @@
+{
+  "name": "sofiane-portfolio-quality",
+  "private": true,
+  "scripts": {"audit": "python tools/audit-seo.py", "test": "python -m unittest discover -s tests -v", "lighthouse": "lhci autorun"},
+  "devDependencies": {"@lhci/cli": "0.16.1"}
+}

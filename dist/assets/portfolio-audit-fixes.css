@@ -18,3 +18,19 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 .off-t-hero-stats-layout .text-eyebrow,.off-t-hero-stats-layout .text-body-lg-brier{color:#555b66!important}
 [data-page="on-track"] .text-on-t-large-number.unit{color:#69717e}
 .projects-page main>section:not(.projects-hero)>.eyebrow,.projects-page #bachelor>.ecf-download{color:#28644f!important}
+
+/* Editorial links must remain identifiable without color (WCAG 1.4.1).
+   Navigation, cards and buttons retain their established treatment. */
+main p a, main li a, .w-richtext a, .text-body a, .text-body-lg-brier a,
+.projects-page .project-description a {
+  text-decoration-line: underline;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .18em;
+  text-decoration-skip-ink: auto;
+}
+
+/* The same date has a light mobile canvas and a dark desktop panel. */
+[data-page="off-track"] .off-t-horiz-title-w .text-descriptor {color:#555b66}
+@media (min-width:992px){
+  [data-page="off-track"] .off-t-horiz-title-w .text-descriptor {color:#afb5c0}
+}

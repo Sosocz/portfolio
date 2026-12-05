@@ -25,6 +25,6 @@ for(const route of ['', 'off-track/','on-track/','projets/','calendar/']){
  assert((head.match(/<title>/g)||[]).length===1);
 }
 const urls=[...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
-assert.deepEqual(urls,['','off-track/','on-track/','projets/','calendar/','mentions-legales/'].map(p=>base+p));
+assert.deepEqual(urls,['','off-track/','on-track/','projets/','calendar/','mentions-legales/','cliptw-studio/','cliptw-studio/conditions/','cliptw-studio/confidentialite/'].map(p=>base+p));
 assert(fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Sitemap: '+base+'sitemap.xml'));
 console.log('PASS: all main canonicals, titles, entity identifiers, structured data and sitemap URLs agree on the GitHub portfolio origin.');

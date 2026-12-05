@@ -1,0 +1,90 @@
+{
+  "sequence": 4,
+  "captured_at": "2026-12-04T22:49:13.984718+00:00",
+  "kind": "public-content-capture",
+  "previous_sha256": "175153c0c790bc7cbbeae4e876b3b5ebb80a2d3504744f3b82083cc27c14fcab",
+  "payload": {
+    "site": "https://portfoliolouisdeniel.com/",
+    "captured_at": "2026-12-04T22:44:52.979706+00:00",
+    "errors": [
+      "https://portfoliolouisdeniel.com/assets/docs/Documentation-TP-Snort.docx: HTTP Error 404: Not Found"
+    ],
+    "rankings": null,
+    "backlinks": null,
+    "best_performing_page": null,
+    "raw_capture_sha256": "c6b18b4d3e4e2ad4a7689f87dee7fecbc0b011569532495a91d6912ddb537764",
+    "capture_scope": "Public metadata and topics only; original local captures retained separately, not republished.",
+    "robots": {
+      "url": "https://portfoliolouisdeniel.com/robots.txt",
+      "status": 404
+    },
+    "pages": [
+      {
+        "url": "https://portfoliolouisdeniel.com/",
+        "final_url": "https://portfoliolouisdeniel.com/",
+        "status": 200,
+        "sha256": "9c298905ed31ca3ac5a5b61ac2485addb48f27926e263fa20bd2268771ac248b",
+        "canonical": [],
+        "links": [
+          "https://github.com/louis000-d",
+          "https://linkedin.com/in/louis-deniel-b120482a8",
+          "https://louis000-d.github.io/stadiumcompany/",
+          "https://portfoliolouisdeniel.com/#a-propos",
+          "https://portfoliolouisdeniel.com/#accueil",
+          "https://portfoliolouisdeniel.com/#competences",
+          "https://portfoliolouisdeniel.com/#contact",
+          "https://portfoliolouisdeniel.com/#documentations",
+          "https://portfoliolouisdeniel.com/#entreprise",
+          "https://portfoliolouisdeniel.com/#formation",
+          "https://portfoliolouisdeniel.com/#veille",
+          "https://portfoliolouisdeniel.com/assets/Réal Pro 1",
+          "https://portfoliolouisdeniel.com/assets/docs/Apache2.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/Configborneradius.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/Configuration-Routeur-R1.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/Configuration-Switch-SWGR2-2.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/Configuration-WiFi-AP.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/Debian.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/Documentation-TP-Snort.docx",
+          "https://portfoliolouisdeniel.com/assets/docs/Installation-OpenSSH-Server.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/MariaDB.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/Ubuntu-server.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/configwin10client.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/glpi.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/ocs.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/pfsense.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/realisation_tailscale_proxmox.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/rsync.docx",
+          "https://portfoliolouisdeniel.com/assets/docs/tableauLouis DENIEL.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/wazuh.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/win-srv.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/zabbix.pdf",
+          "https://portfoliolouisdeniel.com/assets/docs/zimbra.pdf",
+          "https://portfoliolouisdeniel.com/www.linkedin.com/in/louis-deniel-b120482a8",
+          "https://www.cisa.gov/stopransomware",
+          "https://www.europol.europa.eu/",
+          "https://www.ibm.com/topics/internet-of-things",
+          "https://www.linkedin.com/in/louis-deniel-b120482a8/",
+          "https://www.microsoft.com/en-us/microsoft-365/copilot",
+          "https://www.weforum.org/",
+          "mailto:louisdeniel200605@gmail.com",
+          "tel:+33768928618"
+        ],
+        "title": "Portfolio – BTS SIO SISR",
+        "topics_observed": [
+          "radius",
+          "802.1x",
+          "wazuh",
+          "snort",
+          "powershell",
+          "zabbix",
+          "glpi",
+          "active directory",
+          "cisco",
+          "vpn"
+        ],
+        "eligible_for_comparison": true
+      }
+    ]
+  },
+  "sha256": "88b6c39ccf1ac12eaeef3fa0ce83e1181e27f75af813a56b531e32249532e153"
+}

@@ -1,0 +1,802 @@
+{
+  "source_commit": "4b5098ac6dfb220b3f093c78fea35b28523af43d",
+  "run_url": "https://github.com/Sosocz/portfolio/actions/runs/47441328340",
+  "scope": "Lab audit of the local GitHub Pages export, not live production; one run per device/page. Performance gate 80, all other category gates 100.",
+  "reports": [
+    {
+      "device": "mobile",
+      "url": "https://sosocz.github.io/portfolio/mentions-legales/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:52:19.854Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "fcb5562b7e9425ecbb2a14c9f0ea6b5ad7cae50bdf8c06d8260de3efad4a6af8",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "mobile",
+      "url": "https://sosocz.github.io/portfolio/cliptw-studio/conditions/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:52:40.191Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "830a7477ea386df73aefbd89140ed42ea3afba01c5b90de59c5e8b2c9dc00f84",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "mobile",
+      "url": "https://sosocz.github.io/portfolio/off-track/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:51:33.688Z",
+      "scores": {
+        "performance": 0.59,
+        "accessibility": 1,
+        "best-practices": 0.96,
+        "seo": 1
+      },
+      "report_sha256": "7ca429ff05c72c16d9bd6f1ffde0b6197cc3ab0418bea42d9d649b8530814b37",
+      "failed_accessibility_audits": [],
+      "console_errors": [
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/diagnostic-av-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/experience-art/mrg-maintenance-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/network-room-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/experience-art/sg-kiosque-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/knowledge-transfer-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/experience-art/wavestone-av-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/hardware-detail-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/01-franklin-v2-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/02-helpline-v2-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/07-pause-wavestone-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/03-societe-generale-v2-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/documentation-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        }
+      ]
+    },
+    {
+      "device": "mobile",
+      "url": "https://sosocz.github.io/portfolio/calendar/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:52:08.527Z",
+      "scores": {
+        "performance": 0.89,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "6e093f625a6eba9a52712258468a0e2331b58077b011c1b5152e7a1351887142",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "mobile",
+      "url": "https://sosocz.github.io/portfolio/on-track/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:51:45.385Z",
+      "scores": {
+        "performance": 0.7,
+        "accessibility": 1,
+        "best-practices": 0.96,
+        "seo": 1
+      },
+      "report_sha256": "ddae56f62799ad6d36637b82fa427011fdda226086122a8b8e11518115c8aa99",
+      "failed_accessibility_audits": [],
+      "console_errors": [
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/on-track-illustrations/cyber-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/incident-analysis-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/documentation-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/on-track-illustrations/setup-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/hardware-detail-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/04-etudes-v2-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/05-reseau-v3-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/network-room-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/01-franklin-v2-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        }
+      ]
+    },
+    {
+      "device": "mobile",
+      "url": "https://sosocz.github.io/portfolio/cliptw-studio/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:52:30.036Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "d59d807bb1874083a4efea1439bfb47ba9bda818b4c108a5cf054cd5ffd901ff",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "mobile",
+      "url": "https://sosocz.github.io/portfolio/cliptw-studio/confidentialite/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:52:50.290Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "ed53d9cf7202c12d3181f6b445901bd95249503fbe0d4bde5b2b73b86250158f",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "mobile",
+      "url": "https://sosocz.github.io/portfolio/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:48:55.867Z",
+      "scores": {
+        "performance": 0.27,
+        "accessibility": 1,
+        "best-practices": 0.96,
+        "seo": 1
+      },
+      "report_sha256": "031e07dd5cf427131ee455a30af2215b978c04c75b29eb5759bb366f6d8c0316",
+      "failed_accessibility_audits": [],
+      "console_errors": [
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/05-reseau-v3-640.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/04-etudes-v2-640.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/01-franklin-v2-640.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/07-pause-wavestone-640.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        }
+      ]
+    },
+    {
+      "device": "mobile",
+      "url": "https://sosocz.github.io/portfolio/projets/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:51:58.002Z",
+      "scores": {
+        "performance": 0.92,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "c1b6c23f56142662fdf5bd0c892b2e356eba1b3cfdadc9842bc38bf32633c0cc",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "desktop",
+      "url": "https://sosocz.github.io/portfolio/projets/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:52:07.309Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "3ef808a7ce3b916f8aee64aa2753dc6c1968d9cd6382b8f731720fcb8673f119",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "desktop",
+      "url": "https://sosocz.github.io/portfolio/mentions-legales/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:52:29.898Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "5da7d7d48eb3883abdf930e507cb10ef591b6e1b790a82bf76653e849a079ffb",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "desktop",
+      "url": "https://sosocz.github.io/portfolio/cliptw-studio/confidentialite/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:53:00.762Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "fd25d2699479c9920d5a31d1ac92fd58da069adb28ce74639a84c4960d236195",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "desktop",
+      "url": "https://sosocz.github.io/portfolio/calendar/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:52:18.081Z",
+      "scores": {
+        "performance": 0.83,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "83322b66afe9a069fe00e62df94323d44c6d93195e72029291b254660022d837",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "desktop",
+      "url": "https://sosocz.github.io/portfolio/cliptw-studio/conditions/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:52:50.543Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "02a915ffb8ea69d0fad6c066c834834f53151267bccd111e48d5a068dcc69e69",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "desktop",
+      "url": "https://sosocz.github.io/portfolio/cliptw-studio/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:52:40.180Z",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "report_sha256": "e621f83ba0d0d7ac2f787c20d42d4015b6939139686de6324223df260bb7ca40",
+      "failed_accessibility_audits": [],
+      "console_errors": []
+    },
+    {
+      "device": "desktop",
+      "url": "https://sosocz.github.io/portfolio/off-track/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:51:39.431Z",
+      "scores": {
+        "performance": 0.71,
+        "accessibility": 0.96,
+        "best-practices": 0.96,
+        "seo": 1
+      },
+      "report_sha256": "01301e827a555149f3cb7dbbeae351b56b017e434febd4075d35d27968c4f2f8",
+      "failed_accessibility_audits": [
+        "color-contrast"
+      ],
+      "console_errors": [
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/experience-art/mrg-maintenance-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/network-room-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/diagnostic-av-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/experience-art/sg-kiosque-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/knowledge-transfer-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/experience-art/wavestone-av-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/01-franklin-v2-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/hardware-detail-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/07-pause-wavestone-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/02-helpline-v2-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/01-franklin-v2-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        }
+      ]
+    },
+    {
+      "device": "desktop",
+      "url": "https://sosocz.github.io/portfolio/on-track/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:51:52.829Z",
+      "scores": {
+        "performance": 0.91,
+        "accessibility": 1,
+        "best-practices": 0.96,
+        "seo": 1
+      },
+      "report_sha256": "976dfe519e5f6f5680d0de326a2c50c594651f0e50707a336aafd06ce6df65a7",
+      "failed_accessibility_audits": [],
+      "console_errors": [
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/incident-analysis-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/on-track-illustrations/cyber-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/documentation-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/hardware-detail-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/on-track-illustrations/setup-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/04-etudes-v2-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/05-reseau-v3-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/visual-stories-v1/network-room-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/character-scenes/01-franklin-v2-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        },
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/on-track-illustrations/cyber-v1-960.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        }
+      ]
+    },
+    {
+      "device": "desktop",
+      "url": "https://sosocz.github.io/portfolio/",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-12-04T22:48:40.792Z",
+      "scores": {
+        "performance": 0.55,
+        "accessibility": 1,
+        "best-practices": 0.96,
+        "seo": 1
+      },
+      "report_sha256": "e45a2e5d7672eddd5bbe9740cabae2cf781730cee14ac225d90b8261337fe35b",
+      "failed_accessibility_audits": [],
+      "console_errors": [
+        {
+          "source": "network",
+          "description": "Failed to load resource: the server responded with a status of 404 (File not found)",
+          "sourceLocation": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:4173/assets/logos/lycee-jjr-640.webp",
+            "urlProvider": "network",
+            "line": 0,
+            "column": 0
+          }
+        }
+      ]
+    }
+  ]
+}

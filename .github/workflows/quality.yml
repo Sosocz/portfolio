@@ -1,0 +1,115 @@
+name: Portfolio quality (no deployment)
+on:
+  push:
+    branches-ignore: [gh-pages, seo-history]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  technical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - run: node tools/check-empty-room-pass.cjs
+      - run: node tools/check-room-worker.mjs
+      - run: node tools/check-room-meshopt.mjs
+      - run: node tools/check-graphics-demand.cjs
+      - run: node tools/check-runtime-performance.cjs
+      - run: node tools/check-room-first-load.cjs
+      - run: node tools/check-startup.cjs
+      - run: python tools/audit-seo.py --output reports/ci/source-audit.json
+      - run: node tools/check-seo.cjs
+      - run: python tools/seo_history.py data/history
+      - run: python tools/build-github-pages.py .quality-build/portfolio
+      - run: python tools/audit-seo.py .quality-build/portfolio --output reports/ci/build-audit.json
+      - run: node tools/check-seo.cjs .quality-build/portfolio
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: technical-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/ci
+          retention-days: 90
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [mobile, desktop]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: python tools/build-github-pages.py .quality-build/portfolio
+      - name: Lighthouse collect and assert (no public report upload)
+        env:
+          LH_DEVICE: ${{ matrix.device }}
+          PYTHONUNBUFFERED: '1'
+        run: |
+          export CHROME_PATH="$(command -v google-chrome)"
+          npm run lighthouse
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-${{ matrix.device }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            reports/lighthouse
+            .lighthouseci
+          retention-days: 90
+          include-hidden-files: true
+  history:
+    # Persist only trusted default-branch runs/manual runs; never execute PR code
+    # with a write token. This branch is separate from GitHub Pages.
+    if: always() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [technical, lighthouse]
+    permissions:
+      contents: write
+      actions: read
+    concurrency:
+      group: seo-history-append
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          path: reports/ci-artifacts
+      - name: Restore append-only observations from the dedicated history branch
+        shell: bash
+        run: |
+          if git show-ref --verify --quiet refs/remotes/origin/seo-history; then
+            mkdir -p .history-restore
+            git archive origin/seo-history data/history | tar -x -C .history-restore
+            cp -n .history-restore/data/history/*.json data/history/
+          fi
+      - run: python tools/seo_history.py data/history
+      - run: python tools/record-quality-snapshot.py
+      - name: Commit only new history records; no force and no production branch
+        shell: bash
+        run: |
+          git config user.name "portfolio-quality[bot]"
+          git config user.email "portfolio-quality[bot]@users.noreply.github.com"
+          if git show-ref --verify --quiet refs/remotes/origin/seo-history; then
+            cp -a data/history "$RUNNER_TEMP/seo-new-history"
+            git switch --force-create seo-history origin/seo-history
+            cp -n "$RUNNER_TEMP/seo-new-history/"*.json data/history/
+          else
+            git switch -c seo-history
+          fi
+          git add data/history/*.json
+          git diff --cached --quiet || git commit -m "Append quality observations for $GITHUB_SHA"
+          git push origin HEAD:refs/heads/seo-history

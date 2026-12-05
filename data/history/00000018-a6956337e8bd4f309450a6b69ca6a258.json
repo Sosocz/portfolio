@@ -1,0 +1,13 @@
+{
+  "sequence": 18,
+  "captured_at": "2026-12-04T23:00:34.985846+00:00",
+  "kind": "competitor-location-evidence",
+  "previous_sha256": "97160334789ebb421f108fedd2c3f040d3cff459e50d16719d3b2442894e40b3",
+  "payload": {
+    "url": "https://camara-m.fr/profils/",
+    "title": "Profil",
+    "location_terms": [],
+    "scope": "Owner-authored public profile/contact; location not independently verified."
+  },
+  "sha256": "5e7fc9bdd847bd8c4f68a32df23b8346f7747a06d1b189f32eda4931fcfa3733"
+}

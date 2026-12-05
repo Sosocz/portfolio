@@ -1,0 +1,132 @@
+{
+  "retrieved_on": "2026-12-04",
+  "method": "Owner-authored pages; assertions are self-reported, not independently verified.",
+  "pages": {
+    "/": {
+      "url": "https://sosocz.github.io/portfolio/",
+      "source_file": "dist/index.html",
+      "title": "Sofiane Ghazal — Technicien Systèmes & Réseaux · Support N2",
+      "h1": "Sofiane Ghazal",
+      "page_description": "Sofiane Ghazal, technicien systèmes et réseaux en Île-de-France : support N2, Active Directory, Microsoft 365, Windows Server, Linux et projets IT.",
+      "evidence_excerpt": "Aller au contenu CV Go to home Home Expérience Labo Formation epita · campus cyber sofiane.ghazal2@gmail.com github linkedin credly Projets Please rotate your device, This is a vertical drive. Sofiane Ghazal Technicien Systèmes & Réseaux chez HELPLINE · Élève ingénieur au CNAM En cours Cycle ingénieur Bac+5 · IRSM CNAM epita campus cyber tap to lock Back to scroll Message from sofiane Signature sXsx epita · campus cyber Technicien systèmes et réseaux avec plus de deux ans d’expérience en PME et chez de grands comptes. Expérience en support informatique, administration systèmes et maintenance des infrastructures. EXPÉRIENCE PRO : systèmes, réseaux et support. Signature sXsx BTS SIO · OPTION S",
+      "schema_sha256": "d94361c58a5009bb309702d1fb8f109ea7066aeab116fc583a47935241c087e5",
+      "identity_sources": [
+        "https://sosocz.github.io/portfolio/",
+        "https://sosocz.github.io/portfolio/mentions-legales/"
+      ],
+      "limitations": "Self-citation records the actual source; it is not external verification. No ratings, traffic, employer endorsement or credentials added."
+    },
+    "off-track/": {
+      "url": "https://sosocz.github.io/portfolio/off-track/",
+      "source_file": "dist/off-track/index.html",
+      "title": "Expérience IT — Sofiane Ghazal | Systèmes & Réseaux",
+      "h1": "EXP.PRO",
+      "page_description": "Parcours de Sofiane Ghazal chez MRG, Société Générale et Wavestone : support N2, Active Directory, Entra ID, Microsoft 365 et Intune.",
+      "evidence_excerpt": "Aller au contenu CV Go to home Home Expérience Labo Formation epita · campus cyber sofiane.ghazal2@gmail.com github linkedin credly Projets Please rotate your device, This is a vertical drive. EXP. PRO Sofiane Ghazal Systèmes & réseaux Terminal, réseau et ordinateur SUPPORT · SYSTÈMES · RÉSEAUX Technicien systèmes et réseaux , je maintiens les équipements, résous les incidents et accompagne les utilisateurs au quotidien. MRG de septembre 2024 à août 2025, puis HELPLINE : Société Générale de septembre à décembre 2025, Wavestone depuis décembre 2025. Support informatique, administration systèmes, déploiement de postes et maintenance des infrastructures. Terminal, réseau et ordinateur SUR LE TE",
+      "schema_sha256": "7590b4f783f79c33cf00ab11370331150cd46ccfe956c6a0b39c992e3c2df2a6",
+      "identity_sources": [
+        "https://sosocz.github.io/portfolio/",
+        "https://sosocz.github.io/portfolio/mentions-legales/"
+      ],
+      "limitations": "Self-citation records the actual source; it is not external verification. No ratings, traffic, employer endorsement or credentials added."
+    },
+    "on-track/": {
+      "url": "https://sosocz.github.io/portfolio/on-track/",
+      "source_file": "dist/on-track/index.html",
+      "title": "Laboratoire cybersécurité | Sofiane Ghazal",
+      "h1": "Laboratoire cybersécurité",
+      "page_description": "Laboratoires systèmes et réseaux, Hack The Box, Root-Me, HTB Academy et notes de résolution de Sofiane Ghazal.",
+      "evidence_excerpt": "Aller au contenu CV Go to home Home Expérience Labo Formation epita · campus cyber sofiane.ghazal2@gmail.com github linkedin credly Projets Please rotate your device, This is a vertical drive. Laboratoire cybersécurité TRACK sXsx98 PRO HACKER FRANCE APPRENDRE EN PRATIQUANT Technicien systèmes et réseaux, je progresse sur Hack The Box, Root-Me, TryHackMe et HTB Academy : comprendre, tester, recommencer . HTB LABS 582 PTS 462e SAISON EN COURS S. 12 SILVER HTB LABS NIVEAU 85 PRODIGY NIVEAU 85 85 Laboratoire cybersécurité | Sofiane Ghazal Laboratoire cybersécurité | Sofiane Ghazal HTB · ROOT-ME · ACADEMY APPRENDRE en pratiquant , comprendre les systèmes. Et progresser chaque jour. 42 MACHINES HT",
+      "schema_sha256": "3a1c85cdd6ed22afc5b36de6dffd62dd27d102dcdf17405c43fe344b8c3172b9",
+      "identity_sources": [
+        "https://sosocz.github.io/portfolio/",
+        "https://sosocz.github.io/portfolio/mentions-legales/"
+      ],
+      "limitations": "Self-citation records the actual source; it is not external verification. No ratings, traffic, employer endorsement or credentials added."
+    },
+    "projets/": {
+      "url": "https://sosocz.github.io/portfolio/projets/",
+      "source_file": "dist/projets/index.html",
+      "title": "Projets systèmes, réseaux et cybersécurité — Sofiane Ghazal",
+      "h1": "De la théorieau terrain.",
+      "page_description": "Projets de Sofiane Ghazal : infrastructure, systèmes et réseaux, cybersécurité et orchestration IA.",
+      "evidence_excerpt": "Aller au contenu SOFIANE GHAZAL / PORTFOLIO Mon CV ↗ Retour au portfolio ↗ MES PROJETS De la théorie au terrain. Mes réalisations du Bachelor Administrateur Cybersécurité et du BTS SIO SISR, mes déploiements chez MRG et mes laboratoires systèmes, réseaux et cybersécurité. Les architectures cibles et les projets d’automatisation complètent ce parcours. 3 réalisations clés ↓ ECF Bachelor ↓ Projets BTS ↓ Déploiement & sécurité ↓ Infrastructure avancée ↓ Projets personnels & IA ↓ POUR COMMENCER / 3 RÉALISATIONS Du besoin à la preuve. Trois cas concrets pour découvrir ma façon de travailler. Les résultats viennent de mes comptes rendus de laboratoire ; les évolutions proposées restent identifiées",
+      "schema_sha256": "ed0f3dae71cc683ab11495630336182b24c8a99ce3ba1d8e8c7e00b95384872e",
+      "identity_sources": [
+        "https://sosocz.github.io/portfolio/",
+        "https://sosocz.github.io/portfolio/mentions-legales/"
+      ],
+      "limitations": "Self-citation records the actual source; it is not external verification. No ratings, traffic, employer endorsement or credentials added."
+    },
+    "calendar/": {
+      "url": "https://sosocz.github.io/portfolio/calendar/",
+      "source_file": "dist/calendar/index.html",
+      "title": "Formations — Sofiane Ghazal | BTS, Bachelor et CNAM",
+      "h1": "Mon parcours& formations",
+      "page_description": "Formations de Sofiane Ghazal : BTS SIO SISR, Bachelor Administrateur Cybersécurité obtenu en 2026 et cycle ingénieur Informatique IRSM au CNAM, en cours.",
+      "evidence_excerpt": "Aller au contenu CV Go to home Home Expérience Labo Formation epita · campus cyber sofiane.ghazal2@gmail.com github linkedin credly Projets Please rotate your device, This is a vertical drive. Mon parcours & formations Formation & progression BTS SIO SISR, Bachelor Administrateur Cybersécurité et cycle ingénieur Informatique au CNAM. ÉTAPE FORMATION PÉRIODE DOMAINE ÉTABLISSEMENT 01 BTS SIO · SISR 2023–2025 Systèmes & réseaux Lycée Jean-Jacques Rousseau, Montmorency 02 Bachelor Administrateur Cybersécurité Obtenu en 2026 Bac+3 · Titre RNCP niveau 6 EPITA · Campus Cyber 03 Cycle ingénieur Informatique · IRSM En cours Informatique · Réseaux · Systèmes · Multimédia CNAM · CYC9104A · Bac+5 pages ",
+      "schema_sha256": "4f9943e966a50d688e29bcf5920a4e07f177a5e75a6dea4b356f1aee20f2132c",
+      "identity_sources": [
+        "https://sosocz.github.io/portfolio/",
+        "https://sosocz.github.io/portfolio/mentions-legales/"
+      ],
+      "limitations": "Self-citation records the actual source; it is not external verification. No ratings, traffic, employer endorsement or credentials added."
+    },
+    "mentions-legales/": {
+      "url": "https://sosocz.github.io/portfolio/mentions-legales/",
+      "source_file": "dist/mentions-legales/index.html",
+      "title": "Mentions légales et confidentialité · Sofiane Ghazal",
+      "h1": "Mentions légales & confidentialité",
+      "page_description": "Éditeur, hébergement, confidentialité et droits des contenus du portfolio personnel de Sofiane Ghazal.",
+      "evidence_excerpt": "Aller au contenu SOFIANE GHAZAL / PORTFOLIO Retour au portfolio ↗ Mentions légales & confidentialité Éditeur Ce portfolio personnel est édité par Sofiane Ghazal. Il présente son parcours, ses projets et ses activités de formation. Contact : sofiane.ghazal2@gmail.com . Hébergement La version publiée sur sosocz.github.io est hébergée par GitHub Pages. Les informations sur ce service sont accessibles dans la documentation officielle de GitHub Pages . Données et confidentialité Le code de ce portfolio n’intègre pas de traceur publicitaire ni d’outil de mesure d’audience tiers. Les médias, polices et scripts nécessaires à son affichage sont servis depuis le domaine du portfolio. Le fournisseur d’",
+      "schema_sha256": "5d5cb43f0b473c883e4f642c7de43fb30cefc6eab96990ef5db26f5eefca70b4",
+      "identity_sources": [
+        "https://sosocz.github.io/portfolio/",
+        "https://sosocz.github.io/portfolio/mentions-legales/"
+      ],
+      "limitations": "Self-citation records the actual source; it is not external verification. No ratings, traffic, employer endorsement or credentials added."
+    },
+    "cliptw-studio/": {
+      "url": "https://sosocz.github.io/portfolio/cliptw-studio/",
+      "source_file": "dist/cliptw-studio/index.html",
+      "title": "Présentation · ClipTw Studio",
+      "h1": "Du montage local au partage choisi.",
+      "page_description": "ClipTw Studio, outil local de montage vidéo : fonctionnement, confidentialité et conditions d’utilisation.",
+      "evidence_excerpt": "ClipTw Studio Portfolio Conditions Confidentialité MONTAGE VIDÉO SUR WINDOWS Du montage local au partage choisi. ClipTw Studio prépare des vidéos verticales à partir de fichiers locaux, avec recadrage, sous-titres et prévisualisation. Son connecteur TikTok permet de préparer un envoi dont les réglages restent sous le contrôle de l’utilisateur. État du projet — 22 novembre 2026 Prototype local en développement, sans distribution publique à ce jour. L’intégration TikTok n’est pas encore approuvée ni activée en production. Ce site présente le fonctionnement actuel ; il ne permet ni de connecter un compte ni d’envoyer une vidéo. Recadrer Préparation en 9:16, conservation des voix d’origine et pl",
+      "schema_sha256": "ff0ce6350717bfe3e1d3cd60683c23470956e540e652f0d2a9ecc5a78390cf80",
+      "identity_sources": [
+        "https://sosocz.github.io/portfolio/",
+        "https://sosocz.github.io/portfolio/mentions-legales/"
+      ],
+      "limitations": "Self-citation records the actual source; it is not external verification. No ratings, traffic, employer endorsement or credentials added."
+    },
+    "cliptw-studio/conditions/": {
+      "url": "https://sosocz.github.io/portfolio/cliptw-studio/conditions/",
+      "source_file": "dist/cliptw-studio/conditions/index.html",
+      "title": "Conditions d’utilisation · ClipTw Studio",
+      "h1": "Conditions d’utilisation",
+      "page_description": "Conditions d’utilisation du prototype local ClipTw Studio : périmètre, autorisations, droits sur les contenus et limites techniques.",
+      "evidence_excerpt": "ClipTw Studio Portfolio Conditions Confidentialité DOCUMENT DE L’APPLICATION Conditions d’utilisation Version du 22 novembre 2026 Éditeur et périmètre ClipTw Studio est un projet édité par Sofiane Ghazal, joignable à sofiane.ghazal2@gmail.com . Ces conditions concernent le logiciel local de montage et son connecteur TikTok. Les mentions légales du site de présentation sont accessibles depuis le pied de page. Le projet est un prototype en développement, utilisé localement par son propriétaire, sans distribution publique à ce jour. L’intégration TikTok n’est pas approuvée en production. La présence de ces pages ne constitue pas une approbation de l’application par TikTok. Service proposé Le lo",
+      "schema_sha256": "3417eb0b7b81d23792bae6a19e16ec44fd6affffdadc3492e397279d5aaa1a1d",
+      "identity_sources": [
+        "https://sosocz.github.io/portfolio/",
+        "https://sosocz.github.io/portfolio/mentions-legales/"
+      ],
+      "limitations": "Self-citation records the actual source; it is not external verification. No ratings, traffic, employer endorsement or credentials added."
+    },
+    "cliptw-studio/confidentialite/": {
+      "url": "https://sosocz.github.io/portfolio/cliptw-studio/confidentialite/",
+      "source_file": "dist/cliptw-studio/confidentialite/index.html",
+      "title": "Politique de confidentialité · ClipTw Studio",
+      "h1": "Politique de confidentialité",
+      "page_description": "Confidentialité de ClipTw Studio : données locales, services tiers, conservation, suppression et contact de l’éditeur.",
+      "evidence_excerpt": "ClipTw Studio Portfolio Conditions Confidentialité DOCUMENT DE L’APPLICATION Politique de confidentialité Version du 22 novembre 2026 Responsable et champ d’application Sofiane Ghazal est l’éditeur de ClipTw Studio et le contact pour les questions relatives aux données : sofiane.ghazal2@gmail.com . Cette politique décrit le prototype Windows de montage et son connecteur TikTok. À cette date, le logiciel est utilisé localement par son propriétaire, sans distribution publique ; la connexion et la publication par API ne sont pas activées en production. Quelles données sont utilisées ? Données Utilisation et emplacement Vidéos, audio, transcription, sous-titres et paramètres de montage Préparer ",
+      "schema_sha256": "b3f8cf4c5015a26f969c9e674423e536880d360e28ec8add3bf65e5a44257f4d",
+      "identity_sources": [
+        "https://sosocz.github.io/portfolio/",
+        "https://sosocz.github.io/portfolio/mentions-legales/"
+      ],
+      "limitations": "Self-citation records the actual source; it is not external verification. No ratings, traffic, employer endorsement or credentials added."
+    }
+  }
+}

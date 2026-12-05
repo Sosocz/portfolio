@@ -23,7 +23,7 @@ const C=vm.runInNewContext('(class {'+code.slice(a,b)+'})',ctx);
   const html=fs.readFileSync('dist/'+f,'utf8'); assert.match(html, /src="(?:\.\/|\/)portfolio-runtime.js\?v=/);
  }
  // Exercise the renderer against real call order and offscreen gating.
- const ra=code.indexOf('update(){for(let A in this.gl.world.scenes)'),rb=code.indexOf('resize(){',ra);
+ const ra=code.indexOf('update(){',code.indexOf('class $9')),rb=code.indexOf('resize(){',ra);
  const Render=vm.runInNewContext('(class {'+code.slice(ra,rb)+'})');
  const events=[],target={};const renderer=new Render();renderer.gl={world:{scenes:[{defaultRenderTarget:target,isRendering:true,renderPipeline(){events.push('draw')}},{isRendering:false,renderPipeline(){throw Error('offscreen')}}]},scene:{},camera:{instance:{}}};renderer.instance={setRenderTarget(t){events.push(t?'target':'screen')},clear(){events.push('clear')},render(){events.push('compose')}};renderer.update();assert.deepEqual(events,['target','clear','draw','screen','clear','compose']);
  // Duplicate texture variants share one load and still fill both material slots.

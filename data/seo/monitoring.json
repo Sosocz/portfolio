@@ -1,0 +1,70 @@
+{
+  "budget_usd": 0,
+  "paid_network_enabled": false,
+  "subscriptions": false,
+  "auto_top_up": false,
+  "providers_enabled": [
+    "manual-json"
+  ],
+  "target": "https://sosocz.github.io/portfolio/",
+  "market": {
+    "country": "FR",
+    "language": "fr",
+    "devices": [
+      "mobile",
+      "desktop"
+    ]
+  },
+  "competitors": [
+    "https://portfolio.jasir.fr/",
+    "https://agaborit.fr/",
+    "https://fonseca.alwaysdata.net/",
+    "https://portfoliolouisdeniel.com/",
+    "https://bastien-boucaud.fr/"
+  ],
+  "google_positions": {
+    "status": "not_measured",
+    "value": null
+  },
+  "bing_positions": {
+    "status": "not_measured",
+    "value": null
+  },
+  "ai_citations": {
+    "status": "not_measured",
+    "value": null
+  },
+  "keywords": null,
+  "backlinks": null,
+  "required_ranking_fields": [
+    "owner",
+    "keyword",
+    "position",
+    "engine",
+    "country",
+    "device",
+    "period",
+    "source_url",
+    "position_metric"
+  ],
+  "required_backlink_fields": [
+    "owner",
+    "referring_domain",
+    "referring_page",
+    "target_url",
+    "index",
+    "period",
+    "source_url"
+  ],
+  "required_ai_citation_fields": [
+    "prompt",
+    "model",
+    "model_version",
+    "observed_at",
+    "country",
+    "response_file",
+    "cited_url",
+    "source_url"
+  ],
+  "notes": "No engine rank inferred from a search-tool result order. AI citations require retained response evidence; non-observation does not prove absence."
+}
